@@ -1,13 +1,13 @@
 {
-    "hash": "afe2a445ac",
-    "parent_hash": "zie0ke1azv",
-    "title": "Minecraft 3.0 (Using 3D points)",
-    "created": "2025-01-31T07:37:49.210Z",
-    "versionCreatedAt": "2025-01-31T07:37:49.210Z",
-    "stateUrl": "https://www.desmos.com/calc-states/production/version/afe2a445ac/c20189a0-7b31-11f0-ad27-dd320bc3c838",
-    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/afe2a445ac/c20189a0-7b31-11f0-ad27-dd320bc3c838.png",
-    "currentVersion": "c20189a0-7b31-11f0-ad27-dd320bc3c838",
-    "type": "my-graph",
+    "hash": "zoyx69x23d",
+    "parent_hash": "pijygmmhbx",
+    "title": "Minecraft 3.0.1 (Commands Fix)",
+    "created": "2025-06-15T05:41:50.295Z",
+    "versionCreatedAt": "2025-06-15T05:41:50.295Z",
+    "stateUrl": "https://www.desmos.com/calc-states/production/zoyx69x23d",
+    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/zoyx69x23d.png",
+    "currentVersion": "6f3c6670-49ab-11f0-9833-b3cef3a1dfcf",
+    "type": "my-graph-migrated-2025",
     "access": "link",
     "product": "graphing",
     "state": {
@@ -15,10 +15,16 @@
         "randomSeed": "69cdfd17d224b78d90442b429c63c950",
         "graph": {
             "viewport": {
-                "xmin": -2.529085234335199,
-                "ymin": -4.854584313806999,
-                "xmax": 2.5686320508210563,
-                "ymax": 4.427935269908762
+                "xmin": -2.5928067003996498,
+                "ymin": -1.4173947244586824,
+                "xmax": 2.5049105847566056,
+                "ymax": 1.0013659249045201
+            },
+            "__v12ViewportLatexStash": {
+                "xmin": "-2.5928067003996498",
+                "xmax": "2.5049105847566056",
+                "ymin": "-1.4173947244586824",
+                "ymax": "1.0013659249045201"
             }
         },
         "expressions": {
@@ -180,14 +186,14 @@
                     "id": "398",
                     "folderId": "16",
                     "color": "#c74440",
-                    "latex": "c_{oords1}=\\left[\\left(-3,-3,3\\right),\\left(-2,-3,3\\right),\\left(-3,-3,2\\right),\\left(3,-3,3\\right),\\left(-1,-3,3\\right),\\left(-2,-3,2\\right),\\left(-3,-3,1\\right),\\left(2,-3,3\\right),\\left(3,-3,2\\right),\\left(0,-3,3\\right),\\left(-1,-3,2\\right),\\left(-2,-3,1\\right),\\left(-3,-3,0\\right),\\left(1,-3,3\\right),\\left(2,-3,2\\right),\\left(3,-3,1\\right),\\left(0,-3,2\\right),\\left(-1,-3,1\\right),\\left(-2,-3,0\\right),\\left(-3,-3,-1\\right),\\left(1,-3,2\\right),\\left(2,-3,1\\right),\\left(3,-3,0\\right),\\left(-3,-3,-2\\right),\\left(0,-3,1\\right),\\left(-1,-3,0\\right),\\left(-2,-3,-1\\right),\\left(-1,0,3\\right),\\left(-2,0,2\\right),\\left(-3,0,1\\right),\\left(1,-3,1\\right),\\left(2,-3,0\\right),\\left(3,-3,-1\\right),\\left(-3,-3,-3\\right),\\left(-2,-3,-2\\right),\\left(0,-3,0\\right),\\left(-1,-3,-1\\right),\\left(0,-2,1\\right),\\left(0,0,3\\right),\\left(-1,0,2\\right),\\left(-2,0,1\\right),\\left(-3,0,0\\right),\\left(1,-3,0\\right),\\left(1,0,3\\right),\\left(2,-3,-1\\right),\\left(2,-2,0\\right),\\left(2,0,2\\right),\\left(3,-3,-2\\right),\\left(3,0,1\\right),\\left(-2,-3,-3\\right),\\left(-1,-3,-2\\right),\\left(0,-3,-1\\right),\\left(0,-2,0\\right),\\left(-1,-2,-1\\right),\\left(0,0,2\\right),\\left(-1,0,1\\right),\\left(-2,0,0\\right),\\left(-3,0,-1\\right),\\left(-1,1,2\\right),\\left(1,-3,-1\\right),\\left(1,0,2\\right),\\left(2,-3,-2\\right),\\left(2,0,1\\right),\\left(3,-3,-3\\right),\\left(3,0,0\\right),\\left(-1,-3,-3\\right),\\left(0,-3,-2\\right),\\left(0,-1,0\\right),\\left(0,0,1\\right),\\left(-1,0,0\\right),\\left(-2,0,-1\\right),\\left(-1,2,2\\right),\\left(-2,2,1\\right),\\left(1,-3,-2\\right),\\left(1,0,1\\right),\\left(2,-3,-3\\right),\\left(2,0,0\\right),\\left(2,1,1\\right),\\left(3,0,-1\\right),\\left(0,-3,-3\\right),\\left(-2,0,-2\\right),\\left(0,0,0\\right),\\left(-1,0,-1\\right),\\left(0,1,1\\right),\\left(-1,1,0\\right),\\left(-2,1,-1\\right),\\left(0,2,2\\right),\\left(-1,2,1\\right),\\left(-2,2,0\\right),\\left(1,-3,-3\\right),\\left(1,-2,-2\\right),\\left(1,0,0\\right),\\left(1,2,2\\right),\\left(2,0,-1\\right),\\left(2,2,1\\right),\\left(-1,4,2\\right),\\left(-2,4,1\\right),\\left(-1,0,-2\\right),\\left(0,0,-1\\right),\\left(0,1,0\\right),\\left(0,2,1\\right),\\left(-1,2,0\\right),\\left(-2,2,-1\\right),\\left(1,0,-1\\right),\\left(1,1,0\\right),\\left(1,2,1\\right),\\left(2,0,-2\\right),\\left(2,2,0\\right),\\left(0,4,2\\right),\\left(-1,4,1\\right),\\left(-2,4,0\\right),\\left(0,3,1\\right),\\left(-1,3,0\\right),\\left(-1,0,-3\\right),\\left(0,0,-2\\right),\\left(0,1,-1\\right),\\left(0,2,0\\right),\\left(-1,2,-1\\right),\\left(1,4,2\\right),\\left(2,4,1\\right),\\left(1,0,-2\\right),\\left(1,2,0\\right),\\left(2,2,-1\\right),\\left(0,7,0\\right),\\left(0,4,1\\right),\\left(-2,4,-1\\right),\\left(-1,4,0\\right),\\left(0,3,0\\right),\\left(0,0,-3\\right),\\left(-1,2,-2\\right),\\left(0,2,-1\\right),\\left(1,4,1\\right),\\left(2,4,0\\right),\\left(1,3,0\\right),\\left(1,0,-3\\right),\\left(1,1,-2\\right),\\left(1,2,-1\\right),\\left(0,6,0\\right),\\left(0,5,1\\right),\\left(-1,5,0\\right),\\left(0,4,0\\right),\\left(-1,4,-1\\right),\\left(0,3,-1\\right),\\left(0,2,-2\\right),\\left(1,4,0\\right),\\left(2,4,-1\\right),\\left(1,3,-1\\right),\\left(1,2,-2\\right),\\left(0,5,0\\right),\\left(-1,4,-2\\right),\\left(0,4,-1\\right),\\left(1,5,0\\right),\\left(1,4,-1\\right),\\left(0,5,-1\\right),\\left(0,4,-2\\right),\\left(1,4,-2\\right)\\right]"
+                    "latex": "c_{oords1}=\\left[\\left(5,0,5\\right),\\left(4,0,5\\right),\\left(5,0,4\\right),\\left(5,1,5\\right),\\left(3,0,5\\right),\\left(4,0,4\\right),\\left(5,0,3\\right),\\left(4,1,5\\right),\\left(5,1,4\\right),\\left(5,2,5\\right),\\left(2,0,5\\right),\\left(3,0,4\\right),\\left(5,0,2\\right),\\left(4,0,3\\right),\\left(3,1,5\\right),\\left(4,1,4\\right),\\left(5,1,3\\right),\\left(4,2,5\\right),\\left(5,2,4\\right),\\left(1,0,5\\right),\\left(2,0,4\\right),\\left(5,0,1\\right),\\left(4,0,2\\right),\\left(3,0,3\\right),\\left(2,1,5\\right),\\left(3,1,4\\right),\\left(5,1,2\\right),\\left(4,1,3\\right),\\left(3,2,5\\right),\\left(5,2,3\\right),\\left(4,2,4\\right),\\left(0,0,5\\right),\\left(1,0,4\\right),\\left(5,0,0\\right),\\left(4,0,1\\right),\\left(3,0,2\\right),\\left(2,0,3\\right),\\left(1,1,5\\right),\\left(2,1,4\\right),\\left(5,1,1\\right),\\left(4,1,2\\right),\\left(3,1,3\\right),\\left(2,2,5\\right),\\left(5,2,2\\right),\\left(4,2,3\\right),\\left(3,2,4\\right),\\left(0,0,4\\right),\\left(4,0,0\\right),\\left(3,0,1\\right),\\left(1,0,3\\right),\\left(0,1,5\\right),\\left(1,1,4\\right),\\left(5,1,0\\right),\\left(4,1,1\\right),\\left(3,1,2\\right),\\left(2,1,3\\right),\\left(1,2,5\\right),\\left(5,2,1\\right),\\left(4,2,2\\right),\\left(3,2,3\\right),\\left(2,2,4\\right),\\left(0,0,3\\right),\\left(3,0,0\\right),\\left(0,1,4\\right),\\left(4,1,0\\right),\\left(3,1,1\\right),\\left(1,1,3\\right),\\left(0,2,5\\right),\\left(5,2,0\\right),\\left(4,2,1\\right),\\left(3,2,2\\right),\\left(2,2,3\\right),\\left(6,5,2\\right),\\left(5,5,3\\right),\\left(0,1,3\\right),\\left(3,1,0\\right),\\left(0,2,4\\right),\\left(4,2,0\\right),\\left(3,2,1\\right),\\left(1,2,3\\right),\\left(4,3,1\\right),\\left(6,5,1\\right),\\left(5,5,2\\right),\\left(4,5,3\\right),\\left(6,6,2\\right),\\left(5,6,3\\right),\\left(0,2,3\\right),\\left(3,2,0\\right),\\left(4,4,1\\right),\\left(5,5,1\\right),\\left(4,5,2\\right),\\left(6,5,0\\right),\\left(6,6,1\\right),\\left(3,5,3\\right),\\left(4,6,3\\right),\\left(5,6,2\\right),\\left(4,5,1\\right),\\left(5,5,0\\right),\\left(3,5,2\\right),\\left(5,6,1\\right),\\left(4,6,2\\right),\\left(6,6,0\\right),\\left(3,6,3\\right),\\left(5,7,2\\right),\\left(3,5,1\\right),\\left(4,5,0\\right),\\left(5,5,-1\\right),\\left(2,5,2\\right),\\left(4,6,1\\right),\\left(5,6,0\\right),\\left(3,6,2\\right),\\left(4,7,2\\right),\\left(5,7,1\\right),\\left(5,8,1\\right),\\left(4,8,2\\right),\\left(2,5,1\\right),\\left(3,5,0\\right),\\left(4,5,-1\\right),\\left(3,6,1\\right),\\left(4,6,0\\right),\\left(5,6,-1\\right),\\left(2,6,2\\right),\\left(4,7,1\\right),\\left(5,7,0\\right),\\left(3,7,2\\right),\\left(4,8,1\\right),\\left(2,5,0\\right),\\left(3,5,-1\\right),\\left(2,6,1\\right),\\left(3,6,0\\right),\\left(4,6,-1\\right),\\left(4,7,0\\right),\\left(3,7,1\\right),\\left(4,8,0\\right),\\left(3,8,1\\right),\\left(3,6,-1\\right),\\left(2,6,0\\right),\\left(3,7,0\\right),\\left(1,2,4\\right)\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "399",
                     "folderId": "16",
                     "color": "#2d70b3",
-                    "latex": "c_{oords2}=\\left[\\left(1,-1,5\\right),\\left(2,-1,4\\right),\\left(3,-1,3\\right),\\left(4,-1,2\\right),\\left(-4,-1,3\\right),\\left(-3,-1,4\\right),\\left(-2,-1,5\\right),\\left(0,-1,5\\right),\\left(1,-1,4\\right),\\left(2,-1,3\\right),\\left(3,-1,2\\right),\\left(4,-1,1\\right),\\left(-4,-1,2\\right),\\left(-3,-1,3\\right),\\left(-2,-1,4\\right),\\left(-1,-1,5\\right),\\left(-5,-1,1\\right),\\left(0,-1,4\\right),\\left(1,-1,3\\right),\\left(2,-1,2\\right),\\left(3,-1,1\\right),\\left(4,-1,0\\right),\\left(-4,-1,1\\right),\\left(-3,-1,2\\right),\\left(-1,-1,4\\right),\\left(-5,-1,0\\right),\\left(3,-1,0\\right),\\left(4,-1,-1\\right),\\left(-4,-1,0\\right),\\left(-3,-1,1\\right),\\left(-2,-1,2\\right),\\left(-1,-1,3\\right),\\left(-2,0,3\\right),\\left(-5,-1,-1\\right),\\left(0,0,3\\right),\\left(1,0,2\\right),\\left(2,0,1\\right),\\left(3,-1,-1\\right),\\left(-4,-1,-1\\right),\\left(0,0,2\\right),\\left(1,0,1\\right),\\left(2,0,0\\right),\\left(3,-1,-2\\right),\\left(-4,-1,-2\\right),\\left(-3,0,0\\right),\\left(-2,0,1\\right),\\left(-1,0,2\\right),\\left(0,0,1\\right),\\left(2,-1,-2\\right),\\left(3,-1,-3\\right),\\left(2,0,-1\\right),\\left(-4,-1,-3\\right),\\left(-3,-1,-2\\right),\\left(-3,0,-1\\right),\\left(-1,0,1\\right),\\left(1,-1,-2\\right),\\left(1,1,0\\right),\\left(1,0,-1\\right),\\left(1,5,0\\right),\\left(-3,-1,-3\\right),\\left(-2,0,-1\\right),\\left(-2,1,0\\right),\\left(-3,1,-1\\right),\\left(-3,0,-2\\right),\\left(-2,5,0\\right),\\left(0,0,-1\\right),\\left(0,1,0\\right),\\left(1,-1,-3\\right),\\left(1,2,0\\right),\\left(2,-1,-4\\right),\\left(2,0,-3\\right),\\left(0,5,0\\right),\\left(-2,-1,-3\\right),\\left(-2,0,-2\\right),\\left(-1,0,-1\\right),\\left(-2,2,0\\right),\\left(-2,4,0\\right),\\left(-1,5,0\\right),\\left(1,3,0\\right),\\left(0,-1,-3\\right),\\left(0,0,-2\\right),\\left(0,1,-1\\right),\\left(0,4,0\\right),\\left(-2,-1,-4\\right),\\left(-2,3,0\\right),\\left(-1,2,0\\right),\\left(-2,3,0\\right),\\left(-2,3,0\\right),\\left(0,3,0\\right),\\left(0,-1,-4\\right),\\left(1,-1,-5\\right),\\left(-1,-1,-4\\right),\\left(-1,3,0\\right),\\left(-1,0,-3\\right),\\left(-1,-1,-5\\right),\\left(-2,0,-1\\right),\\left(0,1,-1\\right)\\right]"
+                    "latex": "c_{oords2}=\\left[\\left(1,-1,5\\right),\\left(2,-1,4\\right),\\left(3,-1,3\\right),\\left(4,-1,2\\right),\\left(0,-1,5\\right),\\left(1,-1,4\\right),\\left(2,-1,3\\right),\\left(3,-1,2\\right),\\left(4,-1,1\\right),\\left(-1,-1,5\\right),\\left(0,-1,4\\right),\\left(1,-1,3\\right),\\left(2,-1,2\\right),\\left(3,-1,1\\right),\\left(4,-1,0\\right),\\left(-2,-1,5\\right),\\left(-1,-1,4\\right),\\left(3,-1,0\\right),\\left(4,-1,-1\\right),\\left(-2,-1,4\\right),\\left(-1,-1,3\\right),\\left(0,0,3\\right),\\left(1,0,2\\right),\\left(2,0,1\\right),\\left(3,-1,-1\\right),\\left(0,0,2\\right),\\left(1,0,1\\right),\\left(2,0,0\\right),\\left(3,-1,-2\\right),\\left(-3,-1,4\\right),\\left(-2,-1,2\\right),\\left(-1,0,2\\right),\\left(0,0,1\\right),\\left(2,-1,-2\\right),\\left(3,-1,-3\\right),\\left(2,0,-1\\right),\\left(-3,-1,3\\right),\\left(-2,0,3\\right),\\left(-1,0,1\\right),\\left(1,-1,-2\\right),\\left(1,1,0\\right),\\left(1,0,-1\\right),\\left(-4,-1,3\\right),\\left(-3,-1,2\\right),\\left(1,5,0\\right),\\left(0,0,-1\\right),\\left(0,1,0\\right),\\left(1,-1,-3\\right),\\left(1,2,0\\right),\\left(2,-1,-4\\right),\\left(2,0,-3\\right),\\left(-4,-1,2\\right),\\left(-3,-1,1\\right),\\left(-2,0,1\\right),\\left(0,5,0\\right),\\left(1,4,0\\right),\\left(1,-1,-5\\right),\\left(-1,0,-1\\right),\\left(0,-1,-3\\right),\\left(0,0,-2\\right),\\left(1,-1,-4\\right),\\left(-4,-1,1\\right),\\left(-1,1,0\\right),\\left(0,2,0\\right),\\left(1,3,0\\right),\\left(-1,5,0\\right),\\left(0,4,0\\right),\\left(0,-1,-5\\right),\\left(-2,0,-1\\right),\\left(-1,-1,-3\\right),\\left(-1,0,-2\\right),\\left(0,-1,-4\\right),\\left(-5,-1,1\\right),\\left(-4,-1,0\\right),\\left(-3,0,0\\right),\\left(-2,1,0\\right),\\left(-1,2,0\\right),\\left(0,3,0\\right),\\left(-2,5,0\\right),\\left(-1,4,0\\right),\\left(-1,-1,-5\\right),\\left(-4,-1,-1\\right),\\left(-3,-1,-2\\right),\\left(-3,0,-1\\right),\\left(-2,-1,-3\\right),\\left(-2,0,-2\\right),\\left(-1,-1,-4\\right),\\left(-5,-1,0\\right),\\left(-2,2,0\\right),\\left(-1,3,0\\right),\\left(-2,4,0\\right),\\left(-5,-1,-1\\right),\\left(-4,-1,-2\\right),\\left(-3,-1,-3\\right),\\left(-2,-1,-4\\right),\\left(-2,3,0\\right),\\left(-4,-1,-3\\right),\\left(-3,-1,-4\\right)\\right]"
                 },
                 {
                     "type": "expression",
@@ -201,14 +207,14 @@
                     "id": "401",
                     "folderId": "16",
                     "color": "#6042a6",
-                    "latex": "b_{locks1}=\\left[31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,24,24,24,31,31,31,31,31,31,31,9,24,24,24,24,31,24,31,10,24,31,24,31,31,31,22,2,24,24,24,24,7,31,24,31,24,31,24,31,31,22,24,24,24,24,24,31,24,31,24,4,24,31,24,2,24,24,24,4,24,24,24,31,14,24,24,24,24,24,24,24,24,2,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,2,24,24,24,24,24,24,4,24,24,24,2,24,24,24,24,24,24,24,7,24,24,2,24,2,24,24,24,24,24,2,24,24,24,24,24,24,10,24,24\\right]"
+                    "latex": "b_{locks1}=\\left[32,32,32,32,32,32,32,32,32,31,32,32,32,32,32,32,32,31,31,32,32,32,32,32,32,32,32,32,31,31,10,32,32,32,32,32,32,32,32,32,32,32,31,31,31,10,32,32,32,32,32,32,32,32,32,32,31,31,31,31,16,32,32,32,32,32,32,31,31,31,31,31,21,21,32,32,31,31,31,31,19,21,21,21,21,21,31,31,19,21,21,21,21,21,21,21,19,21,21,21,21,21,21,21,21,21,21,21,19,21,21,21,21,21,21,21,21,21,21,21,21,21,19,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,35\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "402",
                     "folderId": "16",
                     "color": "#000000",
-                    "latex": "b_{locks2}=\\left[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,35,34,34,34,35,34,34,34,34,34,35,35,34,3,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,17,34,17,34,34,17,31,31,31,34,17,34,17,34,3,17,35,34,34,17,17,17,17,34,34,31,11,34,17,11,1,1,11,34,34,34,11,35,34,34,34\\right]"
+                    "latex": "b_{locks2}=\\left[34,34,34,34,34,34,34,34,34,34,34,34,35,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,35,34,34,34,34,34,34,3,34,34,17,34,34,35,17,34,17,34,17,34,3,34,35,34,17,17,34,34,34,34,34,34,17,11,17,17,11,34,34,35,34,34,34,34,34,17,11,11,17,11,34,34,34,34,35,34,34,34,17,11,17,34,34,34,34,17,34,34\\right]"
                 },
                 {
                     "type": "expression",
@@ -281,7 +287,7 @@
                     "id": "45",
                     "folderId": "44",
                     "color": "#6042a6",
-                    "latex": "y_{aw}=8.64676575",
+                    "latex": "y_{aw}=8.42501575",
                     "slider": {
                         "hardMin": true,
                         "animationPeriod": 8000,
@@ -293,7 +299,7 @@
                     "id": "46",
                     "folderId": "44",
                     "color": "#000000",
-                    "latex": "p_{itch}=0.339444800150208",
+                    "latex": "p_{itch}=0.42470148452077433",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -306,21 +312,21 @@
                     "id": "47",
                     "folderId": "44",
                     "color": "#c74440",
-                    "latex": "c_{x}=-2.8276331569130706"
+                    "latex": "c_{x}=-3.684556211469964"
                 },
                 {
                     "type": "expression",
                     "id": "48",
                     "folderId": "44",
                     "color": "#2d70b3",
-                    "latex": "c_{y}=3.59"
+                    "latex": "c_{y}=8.29"
                 },
                 {
                     "type": "expression",
                     "id": "49",
                     "folderId": "44",
                     "color": "#388c46",
-                    "latex": "c_{z}=8.285006096647129"
+                    "latex": "c_{z}=4.246997856776025"
                 },
                 {
                     "type": "expression",
@@ -438,52 +444,45 @@
                 },
                 {
                     "type": "expression",
-                    "id": "66",
+                    "id": "8772",
                     "folderId": "65",
-                    "color": "#2d70b3",
-                    "latex": "S_{hiftX}\\left(i\\right)=X\\to X+i"
-                },
-                {
-                    "type": "expression",
-                    "id": "67",
-                    "folderId": "65",
-                    "color": "#388c46",
-                    "latex": "S_{hiftY}\\left(i\\right)=Y\\to Y+i"
-                },
-                {
-                    "type": "expression",
-                    "id": "68",
-                    "folderId": "65",
-                    "color": "#6042a6",
-                    "latex": "S_{hiftZ}\\left(i\\right)=Z\\to Z+i"
+                    "color": "#000000",
+                    "latex": "S_{hift}\\left(x,y,z\\right)=c_{oords}\\to\\left[\\left(c.x+x,c.y+y,c.z+z\\right)\\operatorname{for}c=c_{oords}\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "69",
                     "folderId": "65",
                     "color": "#000000",
-                    "latex": "C_{lear}=X\\to \\left[\\right],Y\\to \\left[\\right],Z\\to \\left[\\right],I_{d}\\to \\left[\\right]"
+                    "latex": "C_{lear}=c_{oords}\\to\\left[\\right],b_{locks}\\to\\left[\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "70",
                     "folderId": "65",
                     "color": "#388c46",
-                    "latex": "F_{ill}\\left(x_{1},y_{1},z_{1},x_{2},y_{2},z_{2},i\\right)=X\\to \\operatorname{join}\\left(X,\\left[x\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right),Y\\to \\operatorname{join}\\left(Y,\\left[y\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right),Z\\to \\operatorname{join}\\left(Z,\\left[z\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right),I_{d}\\to \\operatorname{join}\\left(I_{d},\\left[i\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right)"
+                    "latex": "F_{ill}\\left(x_{1},y_{1},z_{1},x_{2},y_{2},z_{2},i\\right)=c_{oords}\\to\\operatorname{join}\\left(c_{oords},\\left[\\left(x,y,z\\right)\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right),b_{locks}\\to\\operatorname{join}\\left(b_{locks},\\left[i\\operatorname{for}x=\\left[x_{1}...x_{2}\\right],y=\\left[y_{1}...y_{2}\\right],z=\\left[z_{1}...z_{2}\\right]\\right]\\right)"
                 },
                 {
                     "type": "expression",
                     "id": "71",
                     "folderId": "65",
                     "color": "#c74440",
-                    "latex": "S_{etBlock}\\left(x,y,z,i\\right)=X\\to \\operatorname{join}\\left(X,x\\right),Y\\to \\operatorname{join}\\left(Y,y\\right),Z\\to \\operatorname{join}\\left(Z,z\\right),I_{d}\\to \\operatorname{join}\\left(I_{d},i\\right)"
+                    "latex": "S_{etBlock}\\left(x,y,z,i\\right)=b_{locks}\\to\\operatorname{join}\\left(b_{locks},i\\right),c_{oords}\\to\\operatorname{join}\\left(c_{oords},\\left(x,y,z\\right)\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "8770",
+                    "folderId": "65",
+                    "color": "#388c46",
+                    "latex": "F_{illAir}\\left(0,0,0,2,2,2\\right)"
                 },
                 {
                     "type": "expression",
                     "id": "72",
                     "folderId": "65",
                     "color": "#388c46",
-                    "latex": "F_{indBlock}\\left(x,y,z\\right)=\\operatorname{max}\\left(\\left[\\left\\{\\left\\{X\\left[i\\right]=x\\right\\}\\cdot \\left\\{Y\\left[i\\right]=y\\right\\}\\cdot \\left\\{Z\\left[i\\right]=z\\right\\}=1:i,0\\right\\}\\operatorname{for}i=\\left[1...n\\right]\\right]\\right)"
+                    "latex": "F_{indBlock}\\left(x,y,z\\right)=\\max\\left(\\left[\\left\\{\\left\\{c_{oords}\\left[i\\right].x=x\\right\\}\\cdot\\left\\{c_{oords}\\left[i\\right].y=y\\right\\}\\cdot\\left\\{c_{oords}\\left[i\\right].z=z\\right\\}=1:i,0\\right\\}\\operatorname{for}i=\\left[1...n\\right]\\right]\\right)"
                 },
                 {
                     "type": "expression",
@@ -505,7 +504,7 @@
                     "id": "75",
                     "folderId": "65",
                     "color": "#388c46",
-                    "latex": "S_{etAir}\\left(o\\right)=X\\to \\left[X\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right],Y\\to \\left[Y\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right],Z\\to \\left[Z\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right],I_{d}\\to \\left[I_{d}\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right]"
+                    "latex": "S_{etAir}\\left(o\\right)=c_{oords}\\to\\left[c_{oords}\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right],b_{locks}\\to\\left[b_{locks}\\left[o\\left[i\\right]\\right]\\operatorname{for}i=\\left[1...\\operatorname{length}\\left(o\\right)\\right]\\right]"
                 },
                 {
                     "type": "folder",
@@ -544,7 +543,8 @@
                 {
                     "type": "folder",
                     "id": "81",
-                    "title": "Block Face Culling"
+                    "title": "Block Face Culling",
+                    "collapsed": true
                 },
                 {
                     "type": "text",
@@ -570,7 +570,8 @@
                 {
                     "type": "folder",
                     "id": "85",
-                    "title": "Block Vertices"
+                    "title": "Block Vertices",
+                    "collapsed": true
                 },
                 {
                     "type": "text",
@@ -596,7 +597,8 @@
                 {
                     "type": "folder",
                     "id": "89",
-                    "title": "Block Faces"
+                    "title": "Block Faces",
+                    "collapsed": true
                 },
                 {
                     "type": "text",
@@ -661,8 +663,7 @@
                 {
                     "type": "folder",
                     "id": "97",
-                    "title": "Hand/Hand Item",
-                    "collapsed": true
+                    "title": "Hand/Hand Item"
                 },
                 {
                     "type": "expression",
@@ -685,7 +686,7 @@
                     "id": "100",
                     "folderId": "97",
                     "color": "#000000",
-                    "latex": "h_{andColor}=\\left[\\operatorname{rgb}\\left(0,0,0\\right),\\operatorname{rgb}\\left(0,0,0\\right),\\operatorname{rgb}\\left(229,194,152\\right),\\operatorname{rgb}\\left(255,220,177\\right)\\right]"
+                    "latex": "h_{andColor}=\\left[\\operatorname{rgb}\\left(0,0,0\\right),\\operatorname{rgb}\\left(0,0,0\\right),\\operatorname{rgb}\\left(186,138,116\\right),\\operatorname{rgb}\\left(196,148,132\\right)\\right]"
                 },
                 {
                     "type": "expression",
@@ -811,23 +812,6 @@
                 },
                 {
                     "type": "expression",
-                    "id": "113",
-                    "folderId": "109",
-                    "color": "#c74440",
-                    "latex": "I_{nventoryOutline}=\\left\\{S_{howInventory}\\cdot S_{creen}=1:\\left[I_{nventorySlot}\\left(i\\right)\\operatorname{for}i=\\left[0...\\operatorname{length}\\left(I_{nventory}\\right)-1\\right]\\right],\\left[\\right]\\right\\}",
-                    "fill": true,
-                    "lines": true,
-                    "colorLatex": "I_{nventoryOutlineColor}",
-                    "fillOpacity": "2^{-99}",
-                    "lineOpacity": "1",
-                    "lineWidth": "32\\cdot S_{lotSize}",
-                    "clickableInfo": {
-                        "enabled": true,
-                        "latex": "S_{electItem}\\left(\\operatorname{index}\\right)"
-                    }
-                },
-                {
-                    "type": "expression",
                     "id": "114",
                     "folderId": "109",
                     "color": "#c74440",
@@ -838,6 +822,23 @@
                     "fillOpacity": "1",
                     "lineOpacity": "1",
                     "lineWidth": "S_{lotSize}",
+                    "clickableInfo": {
+                        "enabled": true,
+                        "latex": "S_{electItem}\\left(\\operatorname{index}\\right)"
+                    }
+                },
+                {
+                    "type": "expression",
+                    "id": "113",
+                    "folderId": "109",
+                    "color": "#c74440",
+                    "latex": "I_{nventoryOutline}=\\left\\{S_{howInventory}\\cdot S_{creen}=1:\\left[I_{nventorySlot}\\left(i\\right)\\operatorname{for}i=\\left[0...\\operatorname{length}\\left(I_{nventory}\\right)-1\\right]\\right],\\left[\\right]\\right\\}",
+                    "fill": true,
+                    "lines": true,
+                    "colorLatex": "I_{nventoryOutlineColor}",
+                    "fillOpacity": "2^{-99}",
+                    "lineOpacity": "1",
+                    "lineWidth": "32\\cdot S_{lotSize}",
                     "clickableInfo": {
                         "enabled": true,
                         "latex": "S_{electItem}\\left(\\operatorname{index}\\right)"
@@ -868,7 +869,7 @@
                     "id": "118",
                     "folderId": "109",
                     "color": "#000000",
-                    "latex": "S_{howInventory}=0"
+                    "latex": "S_{howInventory}=1"
                 },
                 {
                     "type": "text",
@@ -1110,7 +1111,7 @@
                     "id": "149",
                     "folderId": "128",
                     "color": "#c74440",
-                    "latex": "H_{otBarItems}=\\left[1,35,3,5,10,11,34,31,0\\right]"
+                    "latex": "H_{otBarItems}=\\left[1,35,3,5,10,11,19,16,0\\right]"
                 },
                 {
                     "type": "expression",
@@ -1239,7 +1240,7 @@
                     "id": "162",
                     "folderId": "159",
                     "color": "#388c46",
-                    "latex": "B_{lockModels}=\\operatorname{join}\\left(m_{xDarkRed},m_{xRed},m_{xGold},m_{xYellow},m_{xDarkGreen},m_{xGreen},m_{xAqua},m_{xDarkAqua},m_{xDarkBlue},m_{xBlue},m_{xPurple},m_{xDarkPurple},m_{xLightPurple},m_{xWhite},m_{xGray},m_{xDarkGray},m_{xBlack},m_{xBrown},m_{oakLog},m_{oakPlanks},m_{oakLeaves},m_{spruceLog},m_{sprucePlanks},m_{spruceLeaves},m_{birchLog},m_{birchPlanks},m_{birchLeaves},m_{bricks},m_{stone},m_{sand},m_{grassBlock},m_{snowGrassBlock},m_{mycelium},m_{netherrack},m_{lava}\\right)"
+                    "latex": "B_{lockModels}=\\operatorname{join}\\left(m_{xDarkRed},m_{xRed},m_{xGold},m_{xYellow},m_{xDarkGreen},m_{xGreen},m_{xAqua},m_{xDarkAqua},m_{xDarkBlue},m_{xBlue},m_{xPurple},m_{xDarkPurple},m_{xLightPurple},m_{xWhite},m_{xGray},m_{xDarkGray},m_{xBlack},m_{xBrown},m_{oakLog},m_{oakPlanks},m_{oakLeaves},m_{spruceLog},m_{sprucePlanks},m_{spruceLeaves},m_{birchLog},m_{birchPlanks},m_{birchLeaves},m_{bricks},m_{stone},m_{sand},m_{grassBlock},m_{dirt},m_{mycelium},m_{netherrack},m_{lava}\\right)"
                 },
                 {
                     "type": "expression",
@@ -1463,7 +1464,7 @@
                     "id": "194",
                     "folderId": "159",
                     "color": "#c74440",
-                    "latex": "m_{snowGrassBlock}=\\operatorname{join}\\left(c_{snow},c_{dirt},c_{dirt},c_{dirt},c_{dirt},c_{dirt}\\right)"
+                    "latex": "m_{dirt}=m\\left(c_{dirt}\\right)"
                 },
                 {
                     "type": "expression",
