@@ -1,12 +1,12 @@
 {
-    "hash": "r9whkqt0zk",
-    "parent_hash": "bv7jiaigz8",
-    "title": "Minecraft 3.2 (Hitbox collision)",
-    "created": "2025-07-03T20:43:50.637Z",
-    "versionCreatedAt": "2025-07-03T21:42:04.988Z",
-    "stateUrl": "https://www.desmos.com/calc-states/production/version/r9whkqt0zk/8f9bceb0-5856-11f0-8a8b-6db2460037b4",
-    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/r9whkqt0zk/8f9bceb0-5856-11f0-8a8b-6db2460037b4.png",
-    "currentVersion": "8f9bceb0-5856-11f0-8a8b-6db2460037b4",
+    "hash": "fdfdn72cka",
+    "parent_hash": "r9whkqt0zk",
+    "title": "Minecraft 3.2 (Creative mode vertical hitbox collision)",
+    "created": "2025-07-04T04:33:16.903Z",
+    "versionCreatedAt": "2025-07-04T04:39:23.365Z",
+    "stateUrl": "https://www.desmos.com/calc-states/production/version/fdfdn72cka/dba9ab30-5890-11f0-bf6a-6f540fbad190",
+    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/fdfdn72cka/dba9ab30-5890-11f0-bf6a-6f540fbad190.png",
+    "currentVersion": "dba9ab30-5890-11f0-bf6a-6f540fbad190",
     "type": "my-graph",
     "access": "link",
     "product": "graphing",
@@ -16,15 +16,15 @@
         "graph": {
             "viewport": {
                 "xmin": -2.5310412759119862,
-                "ymin": -1.4177935143305416,
+                "ymin": -2.37244881256476,
                 "xmax": 2.566676009244269,
-                "ymax": 1.000967135032661
+                "ymax": 1.9556224332668792
             },
             "__v12ViewportLatexStash": {
                 "xmin": "-2.5310412759119862",
                 "xmax": "2.566676009244269",
-                "ymin": "-1.4177935143305416",
-                "ymax": "1.000967135032661"
+                "ymin": "-2.37244881256476",
+                "ymax": "1.9556224332668792"
             }
         },
         "expressions": {
@@ -166,7 +166,7 @@
                     "id": "17",
                     "folderId": "16",
                     "color": "#388c46",
-                    "latex": "m_{x}=0"
+                    "latex": "m_{x}=\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)\\cdot y_{awSin}+\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)\\cdot y_{awCos}"
                 },
                 {
                     "type": "expression",
@@ -180,7 +180,7 @@
                     "id": "19",
                     "folderId": "16",
                     "color": "#000000",
-                    "latex": "m_{z}=0"
+                    "latex": "m_{z}=\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)\\cdot y_{awCos}-\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)\\cdot y_{awSin}"
                 },
                 {
                     "type": "expression",
@@ -257,7 +257,7 @@
                     "id": "24",
                     "folderId": "16",
                     "color": "#c74440",
-                    "latex": "a_{pplyGravity}=\\left\\{c_{reativeMode}=0:m_{y}\\to\\left\\{b_{lockBelow}.y=c_{y}-1:\\max\\left(m_{y},0\\right),\\left(m_{y}-0.08\\right)\\cdot0.98\\right\\}\\right\\}"
+                    "latex": "a_{pplyGravity}=m_{y}\\to\\left\\{c_{reativeMode}=1:\\left(A_{toggled}-B_{toggled}\\right)\\cdot0.21,\\left\\{b_{lockBelow}.y=c_{y}-1:\\max\\left(m_{y},0\\right),\\left(m_{y}-0.08\\right)\\cdot0.98\\right\\}\\right\\}"
                 },
                 {
                     "type": "expression",
@@ -271,7 +271,7 @@
                     "id": "26",
                     "folderId": "16",
                     "color": "#c74440",
-                    "latex": "c_{reativeMode}=1",
+                    "latex": "c_{reativeMode}=0",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -412,7 +412,7 @@
                     "id": "46",
                     "folderId": "45",
                     "color": "#6042a6",
-                    "latex": "y_{aw}=0.78626575",
+                    "latex": "y_{aw}=0.79926575",
                     "slider": {
                         "hardMin": true,
                         "animationPeriod": 8000,
@@ -424,7 +424,7 @@
                     "id": "47",
                     "folderId": "45",
                     "color": "#000000",
-                    "latex": "p_{itch}=0.281315081720358",
+                    "latex": "p_{itch}=0.41830273246623545",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -437,21 +437,21 @@
                     "id": "48",
                     "folderId": "45",
                     "color": "#c74440",
-                    "latex": "c_{x}=-1.838951666669416"
+                    "latex": "c_{x}=0.7821696437997498"
                 },
                 {
                     "type": "expression",
                     "id": "49",
                     "folderId": "45",
                     "color": "#2d70b3",
-                    "latex": "c_{y}=3.9"
+                    "latex": "c_{y}=3"
                 },
                 {
                     "type": "expression",
                     "id": "50",
                     "folderId": "45",
                     "color": "#388c46",
-                    "latex": "c_{z}=-2.182720923407289"
+                    "latex": "c_{z}=3.190055818683484"
                 },
                 {
                     "type": "expression",
@@ -556,7 +556,7 @@
                     "id": "64",
                     "folderId": "63",
                     "color": "#c74440",
-                    "latex": "t_{ick}\\left(d_{t}\\right)=r_{otateCamera},m_{oveCamera},m_{oveVertical},a_{pplyGravity}"
+                    "latex": "t_{ick}\\left(d_{t}\\right)=r_{otateCamera},m_{oveCamera},a_{pplyGravity}"
                 },
                 {
                     "type": "folder",
@@ -2826,7 +2826,8 @@
                 {
                     "type": "folder",
                     "id": "323",
-                    "title": "Camera Movement and Rotation"
+                    "title": "Camera Movement and Rotation",
+                    "collapsed": true
                 },
                 {
                     "type": "expression",
@@ -2854,26 +2855,34 @@
                     "id": "327",
                     "folderId": "323",
                     "color": "#388c46",
-                    "latex": "m_{oveCamera}=m_{oveCameraX}\\left(\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)\\cdot y_{awSin}+\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)\\cdot y_{awCos}+m_{x}\\right),m_{oveCameraZ}\\left(\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)\\cdot y_{awCos}-\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)\\cdot y_{awSin}+m_{z}\\right)"
+                    "latex": "m_{oveCamera}=m_{oveCameraX},m_{oveCameraY},m_{oveCameraZ}"
                 },
                 {
                     "type": "expression",
                     "id": "328",
                     "folderId": "323",
                     "color": "#2d70b3",
-                    "latex": "m_{oveCameraX}\\left(d_{x}\\right)=c_{x}\\to\\left\\{d_{x}>0:\\left\\{c_{x}+d_{x}+0.3\\ge b_{lockEast}.x:b_{lockEast}.x-0.3,c_{x}+d_{x}\\right\\},\\left\\{c_{x}+d_{x}-1.3<b_{lockWest}.x:b_{lockWest}.x+1.3,c_{x}+d_{x}\\right\\}\\right\\}"
+                    "latex": "m_{oveCameraX}=c_{x}\\to\\left\\{m_{x}>0:\\left\\{c_{x}+m_{x}+0.3\\ge b_{lockEast}.x:b_{lockEast}.x-0.3,c_{x}+m_{x}\\right\\},\\left\\{c_{x}+m_{x}-1.3<b_{lockWest}.x:b_{lockWest}.x+1.3,c_{x}+m_{x}\\right\\}\\right\\}"
+                },
+                {
+                    "type": "expression",
+                    "id": "8830",
+                    "folderId": "323",
+                    "color": "#c74440",
+                    "latex": "m_{oveCameraY}=c_{y}\\to\\left\\{c_{y}+m_{y}<b_{lockBelow}.y+1:b_{lockBelow}.y+1,c_{y}+m_{y}\\right\\}"
                 },
                 {
                     "type": "expression",
                     "id": "329",
                     "folderId": "323",
                     "color": "#388c46",
-                    "latex": "m_{oveCameraZ}\\left(d_{z}\\right)=c_{z}\\to\\left\\{d_{z}>0:\\left\\{c_{z}+d_{z}+0.3\\ge b_{lockSouth}.z:b_{lockSouth}.z-0.3,c_{z}+d_{z}\\right\\},\\left\\{c_{z}+d_{z}-1.3<b_{lockNorth}.z:b_{lockNorth}.z+1.3,c_{z}+d_{z}\\right\\}\\right\\}"
+                    "latex": "m_{oveCameraZ}=c_{z}\\to\\left\\{m_{z}>0:\\left\\{c_{z}+m_{z}+0.3\\ge b_{lockSouth}.z:b_{lockSouth}.z-0.3,c_{z}+m_{z}\\right\\},\\left\\{c_{z}+m_{z}-1.3<b_{lockNorth}.z:b_{lockNorth}.z+1.3,c_{z}+m_{z}\\right\\}\\right\\}"
                 },
                 {
                     "type": "folder",
                     "id": "330",
-                    "title": "Buttons"
+                    "title": "Buttons",
+                    "collapsed": true
                 },
                 {
                     "type": "expression",
@@ -2958,20 +2967,6 @@
                 },
                 {
                     "type": "expression",
-                    "id": "340",
-                    "folderId": "330",
-                    "color": "#388c46",
-                    "latex": "a_{pplyFlight}=c_{y}+0.1\\cdot\\left(A_{toggled}-B_{toggled}\\right)"
-                },
-                {
-                    "type": "expression",
-                    "id": "341",
-                    "folderId": "330",
-                    "color": "#388c46",
-                    "latex": "a_{pplyMotion}=\\left\\{c_{y}+m_{y}<b_{lockBelow}.y+1:b_{lockBelow}.y+1,c_{y}+m_{y}\\right\\}"
-                },
-                {
-                    "type": "expression",
                     "id": "344",
                     "folderId": "330",
                     "color": "#2d70b3",
@@ -2998,13 +2993,6 @@
                     "folderId": "330",
                     "color": "#2d70b3",
                     "latex": "B_{toggled}=0"
-                },
-                {
-                    "type": "expression",
-                    "id": "348",
-                    "folderId": "330",
-                    "color": "#c74440",
-                    "latex": "m_{oveVertical}=c_{y}\\to \\left\\{c_{reativeMode}=1:a_{pplyFlight},a_{pplyMotion}\\right\\}"
                 }
             ],
             "ticker": {
