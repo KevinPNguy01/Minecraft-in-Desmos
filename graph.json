@@ -1,12 +1,12 @@
 {
-    "hash": "ofl9ftseoe",
-    "parent_hash": "b5mjub3rhu",
-    "title": "Minecraft 3.4 (Settings Revamp)",
-    "created": "2025-07-06T05:08:30.964Z",
-    "versionCreatedAt": "2025-07-07T22:51:57.945Z",
-    "stateUrl": "https://www.desmos.com/calc-states/production/version/ofl9ftseoe/fc74f760-5b84-11f0-9e93-698bb1fcade4",
-    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/ofl9ftseoe/fc74f760-5b84-11f0-9e93-698bb1fcade4.png",
-    "currentVersion": "fc74f760-5b84-11f0-9e93-698bb1fcade4",
+    "hash": "zvjggazqeq",
+    "parent_hash": "ofl9ftseoe",
+    "title": "Minecraft 3.4.1 (Better joysticks)",
+    "created": "2025-07-07T23:14:54.373Z",
+    "versionCreatedAt": "2025-07-07T23:15:02.032Z",
+    "stateUrl": "https://www.desmos.com/calc-states/production/version/zvjggazqeq/3574c3d0-5b88-11f0-9e93-698bb1fcade4",
+    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/zvjggazqeq/3574c3d0-5b88-11f0-9e93-698bb1fcade4.png",
+    "currentVersion": "3574c3d0-5b88-11f0-9e93-698bb1fcade4",
     "type": "my-graph",
     "access": "link",
     "product": "graphing",
@@ -16,15 +16,15 @@
         "graph": {
             "viewport": {
                 "xmin": -2.9671072369796256,
-                "ymin": -2.206312621334969,
+                "ymin": -1.91619125731345,
                 "xmax": 3.147415473462937,
-                "ymax": 1.275143746923265
+                "ymax": 0.9850223829017448
             },
             "__v12ViewportLatexStash": {
                 "xmin": "-2.9671072369796256",
                 "xmax": "3.147415473462937",
-                "ymin": "-2.206312621334969",
-                "ymax": "1.275143746923265"
+                "ymin": "-1.91619125731345",
+                "ymax": "0.9850223829017448"
             }
         },
         "expressions": {
@@ -32,7 +32,8 @@
                 {
                     "type": "folder",
                     "id": "32",
-                    "title": "Sky"
+                    "title": "Sky",
+                    "collapsed": true
                 },
                 {
                     "type": "text",
@@ -151,7 +152,7 @@
                     "id": "18",
                     "folderId": "32",
                     "color": "#2d70b3",
-                    "latex": "t_{ime}=14680",
+                    "latex": "t_{ime}=6380",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -421,14 +422,14 @@
                     "id": "82",
                     "folderId": "80",
                     "color": "#c74440",
-                    "latex": "c_{oords}=\\left[\\left(5,0,0\\right),\\left(5,0,1\\right),\\left(5,1,0\\right),\\left(4,0,0\\right),\\left(6,7,0\\right),\\left(5,7,-1\\right),\\left(5,8,0\\right),\\left(5,9,1\\right),\\left(5,0,2\\right),\\left(5,1,1\\right),\\left(4,1,0\\right),\\left(5,2,0\\right),\\left(3,0,0\\right),\\left(4,0,1\\right),\\left(5,0,5\\right),\\left(6,6,0\\right),\\left(5,6,-1\\right),\\left(4,7,-1\\right),\\left(6,7,1\\right),\\left(4,8,0\\right),\\left(5,8,1\\right),\\left(4,9,1\\right),\\left(3,1,0\\right),\\left(5,1,2\\right),\\left(4,1,1\\right),\\left(5,2,1\\right),\\left(4,2,0\\right),\\left(3,0,1\\right),\\left(4,0,2\\right),\\left(5,0,3\\right),\\left(5,0,4\\right),\\left(4,0,5\\right),\\left(5,1,5\\right),\\left(6,6,1\\right),\\left(5,6,0\\right),\\left(4,6,-1\\right),\\left(3,7,-1\\right),\\left(6,7,2\\right),\\left(3,8,0\\right),\\left(5,8,2\\right),\\left(3,9,1\\right),\\left(4,9,2\\right),\\left(5,1,3\\right),\\left(3,1,1\\right),\\left(3,2,0\\right),\\left(4,1,2\\right),\\left(5,2,2\\right),\\left(4,2,1\\right),\\left(4,0,3\\right),\\left(3,0,2\\right),\\left(5,1,4\\right),\\left(4,1,5\\right),\\left(5,2,5\\right),\\left(4,0,4\\right),\\left(3,0,5\\right),\\left(3,6,-1\\right),\\left(6,6,2\\right),\\left(5,6,1\\right),\\left(4,6,0\\right),\\left(3,8,1\\right),\\left(4,8,2\\right),\\left(4,1,3\\right),\\left(5,2,3\\right),\\left(3,1,2\\right),\\left(4,2,2\\right),\\left(3,2,1\\right),\\left(4,3,1\\right),\\left(3,0,3\\right),\\left(4,1,4\\right),\\left(5,2,4\\right),\\left(3,1,5\\right),\\left(4,2,5\\right),\\left(3,0,4\\right),\\left(2,0,5\\right),\\left(3,6,0\\right),\\left(5,6,2\\right),\\left(2,7,0\\right),\\left(5,7,3\\right),\\left(3,8,2\\right),\\left(3,1,3\\right),\\left(4,2,3\\right),\\left(4,4,1\\right),\\left(3,2,2\\right),\\left(2,0,3\\right),\\left(3,1,4\\right),\\left(4,2,4\\right),\\left(2,1,5\\right),\\left(3,2,5\\right),\\left(2,0,4\\right),\\left(1,0,5\\right),\\left(4,5,1\\right),\\left(5,6,3\\right),\\left(4,6,2\\right),\\left(3,6,1\\right),\\left(2,6,0\\right),\\left(2,7,1\\right),\\left(4,7,3\\right),\\left(0,0,5\\right),\\left(2,1,3\\right),\\left(3,2,3\\right),\\left(1,0,3\\right),\\left(2,1,4\\right),\\left(3,2,4\\right),\\left(1,1,5\\right),\\left(2,2,5\\right),\\left(1,0,4\\right),\\left(4,6,3\\right),\\left(2,6,1\\right),\\left(3,7,3\\right),\\left(2,7,2\\right),\\left(0,0,3\\right),\\left(0,1,5\\right),\\left(0,0,4\\right),\\left(1,1,3\\right),\\left(2,2,3\\right),\\left(1,1,4\\right),\\left(2,2,4\\right),\\left(1,2,5\\right),\\left(3,6,3\\right),\\left(2,6,2\\right),\\left(0,1,3\\right),\\left(0,1,4\\right),\\left(0,2,5\\right),\\left(1,2,3\\right),\\left(1,2,4\\right),\\left(0,2,3\\right),\\left(0,2,4\\right),\\left(3,6,2\\right)\\right]"
+                    "latex": "c_{oords}=\\left[\\left(5,0,0\\right),\\left(6,7,0\\right),\\left(5,7,-1\\right),\\left(5,8,0\\right),\\left(5,9,1\\right),\\left(5,0,5\\right),\\left(4,0,0\\right),\\left(5,0,1\\right),\\left(5,1,0\\right),\\left(4,7,-1\\right),\\left(5,6,-1\\right),\\left(4,8,0\\right),\\left(4,9,1\\right),\\left(6,6,0\\right),\\left(6,7,1\\right),\\left(5,8,1\\right),\\left(5,0,4\\right),\\left(4,0,5\\right),\\left(5,1,5\\right),\\left(3,0,0\\right),\\left(4,1,0\\right),\\left(4,0,1\\right),\\left(5,0,2\\right),\\left(5,1,1\\right),\\left(5,2,0\\right),\\left(3,9,1\\right),\\left(3,7,-1\\right),\\left(3,8,0\\right),\\left(4,6,-1\\right),\\left(5,6,0\\right),\\left(4,9,2\\right),\\left(6,6,1\\right),\\left(6,7,2\\right),\\left(5,8,2\\right),\\left(5,0,3\\right),\\left(3,0,5\\right),\\left(4,0,4\\right),\\left(5,1,4\\right),\\left(4,1,5\\right),\\left(5,2,5\\right),\\left(3,0,1\\right),\\left(4,0,2\\right),\\left(5,1,2\\right),\\left(5,2,1\\right),\\left(3,1,0\\right),\\left(4,2,0\\right),\\left(3,6,-1\\right),\\left(3,8,1\\right),\\left(4,6,0\\right),\\left(5,6,1\\right),\\left(4,8,2\\right),\\left(6,6,2\\right),\\left(2,0,5\\right),\\left(4,0,3\\right),\\left(5,1,3\\right),\\left(3,0,4\\right),\\left(3,1,5\\right),\\left(4,2,5\\right),\\left(5,2,4\\right),\\left(3,0,2\\right),\\left(5,2,2\\right),\\left(3,2,0\\right),\\left(4,2,1\\right),\\left(3,1,1\\right),\\left(5,7,3\\right),\\left(0,0,5\\right),\\left(2,7,0\\right),\\left(3,6,0\\right),\\left(3,8,2\\right),\\left(5,6,2\\right),\\left(1,0,5\\right),\\left(2,0,4\\right),\\left(2,1,5\\right),\\left(3,0,3\\right),\\left(5,2,3\\right),\\left(3,2,5\\right),\\left(4,2,4\\right),\\left(4,3,1\\right),\\left(3,2,1\\right),\\left(4,2,2\\right),\\left(3,1,2\\right),\\left(4,7,3\\right),\\left(5,6,3\\right),\\left(0,0,4\\right),\\left(0,1,5\\right),\\left(2,6,0\\right),\\left(2,7,1\\right),\\left(3,6,1\\right),\\left(4,5,1\\right),\\left(4,6,2\\right),\\left(1,0,4\\right),\\left(1,1,5\\right),\\left(2,0,3\\right),\\left(2,2,5\\right),\\left(4,2,3\\right),\\left(3,2,4\\right),\\left(3,1,3\\right),\\left(3,2,2\\right),\\left(4,4,1\\right),\\left(3,7,3\\right),\\left(4,6,3\\right),\\left(0,0,3\\right),\\left(0,1,4\\right),\\left(0,2,5\\right),\\left(2,6,1\\right),\\left(2,7,2\\right),\\left(3,6,2\\right),\\left(1,0,3\\right),\\left(1,2,5\\right),\\left(3,2,3\\right),\\left(2,1,3\\right),\\left(2,2,4\\right),\\left(3,6,3\\right),\\left(0,1,3\\right),\\left(0,2,4\\right),\\left(2,6,2\\right),\\left(1,2,4\\right),\\left(1,1,3\\right),\\left(2,2,3\\right),\\left(0,2,3\\right),\\left(1,2,3\\right)\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "83",
                     "folderId": "80",
                     "color": "#2d70b3",
-                    "latex": "b_{locks}=\\left[32,32,32,32,21,21,21,21,32,32,32,31,32,32,32,21,21,21,21,21,21,21,32,32,32,31,31,32,32,32,32,32,32,21,21,21,21,21,21,21,21,21,32,32,31,32,31,31,32,32,32,32,31,32,32,21,21,21,21,21,21,32,31,32,31,31,19,32,32,31,32,31,32,32,21,21,21,21,21,32,31,19,31,32,32,10,32,31,32,32,19,21,21,21,21,21,21,32,32,31,32,32,10,32,31,32,21,21,21,21,32,32,32,32,31,32,16,31,21,21,32,32,31,31,35,31,31,21\\right]"
+                    "latex": "b_{locks}=\\left[32,21,21,21,21,32,32,32,32,21,21,21,21,21,21,21,32,32,32,32,32,32,32,32,31,21,21,21,21,21,21,21,21,21,32,32,32,32,32,31,32,32,32,31,32,31,21,21,21,21,21,21,32,32,32,32,32,31,31,32,31,31,31,32,21,32,21,21,21,21,32,32,32,32,31,31,10,19,31,31,32,21,21,32,32,21,21,21,19,21,32,32,32,31,31,10,32,31,19,21,21,32,32,31,21,21,21,32,31,31,32,16,21,32,31,21,35,32,31,31,31\\right]"
                 },
                 {
                     "type": "expression",
@@ -536,7 +537,7 @@
                     "id": "99",
                     "folderId": "98",
                     "color": "#6042a6",
-                    "latex": "y_{aw}=17.31826575",
+                    "latex": "y_{aw}=20.37639075",
                     "slider": {
                         "hardMin": true,
                         "animationPeriod": 8000,
@@ -548,7 +549,7 @@
                     "id": "100",
                     "folderId": "98",
                     "color": "#000000",
-                    "latex": "p_{itch}=-0.01868682898631124",
+                    "latex": "p_{itch}=0.5025079696292035",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -561,7 +562,7 @@
                     "id": "101",
                     "folderId": "98",
                     "color": "#c74440",
-                    "latex": "c_{x}=3.5078921712969198"
+                    "latex": "c_{x}=1.5633210848215384"
                 },
                 {
                     "type": "expression",
@@ -575,7 +576,7 @@
                     "id": "103",
                     "folderId": "98",
                     "color": "#388c46",
-                    "latex": "c_{z}=4.285587954646085"
+                    "latex": "c_{z}=4.550408859074107"
                 },
                 {
                     "type": "expression",
@@ -1340,7 +1341,7 @@
                     "id": "201",
                     "folderId": "181",
                     "color": "#388c46",
-                    "latex": "S_{electedItemSlot}=7",
+                    "latex": "S_{electedItemSlot}=8",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -1354,7 +1355,7 @@
                     "id": "202",
                     "folderId": "181",
                     "color": "#c74440",
-                    "latex": "H_{otBarItems}=\\left[1,35,3,5,10,16,19,21,0\\right]"
+                    "latex": "H_{otBarItems}=\\left[1,35,3,5,10,16,32,31,0\\right]"
                 },
                 {
                     "type": "expression",
@@ -2339,8 +2340,7 @@
                 {
                     "type": "folder",
                     "id": "341",
-                    "title": "Left stick",
-                    "collapsed": true
+                    "title": "Left stick"
                 },
                 {
                     "type": "expression",
@@ -2366,7 +2366,7 @@
                     "id": "344",
                     "folderId": "341",
                     "color": "#000000",
-                    "latex": "L_{JoyStickPos}=\\left(-0.302,-1.025\\right)",
+                    "latex": "L_{JoyStickPos}=\\left(-0.448,-1.225\\right)",
                     "points": false,
                     "pointSize": "0"
                 },
@@ -2387,7 +2387,7 @@
                     "id": "346",
                     "folderId": "341",
                     "color": "#c74440",
-                    "latex": "\\left(x-L_{JoyStickCenter}.x\\right)^{2}+\\left(y-L_{JoyStickCenter}.y\\right)^{2}\\le \\frac{J_{oyStickSize}}{2}^{2}",
+                    "latex": "\\left(x-L_{JoyStickCenter}.x\\right)^{2}+\\left(y-L_{JoyStickCenter}.y\\right)^{2}\\le\\frac{J_{oyStickSize}}{2}^{2}",
                     "fill": true,
                     "lines": false,
                     "colorLatex": "J_{oyStickColor}",
@@ -2407,32 +2407,29 @@
                     "lineWidth": "0"
                 },
                 {
-                    "type": "expression",
-                    "id": "348",
+                    "type": "image",
+                    "id": "9007",
                     "folderId": "341",
-                    "color": "#000000",
-                    "latex": "\\left(x-L_{JoyStickThumb}.x\\right)^{2}+\\left(y-L_{JoyStickThumb}.y\\right)^{2}\\le \\frac{J_{oyStickSize}}{2}^{2}",
-                    "fill": true,
-                    "lines": true,
-                    "fillOpacity": "1",
-                    "lineOpacity": "1",
-                    "lineWidth": "1"
-                },
-                {
-                    "type": "expression",
-                    "id": "349",
-                    "folderId": "341",
-                    "color": "#c74440",
-                    "latex": "\\left(x-L_{JoyStickThumb}.x\\right)^{2}+\\left(y-L_{JoyStickThumb}.y\\right)^{2}\\le \\frac{J_{oyStickSize}}{2}^{2}",
-                    "fill": true,
-                    "lines": false,
-                    "colorLatex": "J_{oyStickThumbColor}",
-                    "fillOpacity": "1",
-                    "lineWidth": "0",
+                    "image_url": "data:image/png;base64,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",
+                    "name": "download.svg",
+                    "foreground": true,
+                    "center": "C_{3}",
+                    "width": "1.25J_{oyStickSize}",
+                    "height": "1.25J_{oyStickSize}",
                     "clickableInfo": {
                         "enabled": true,
                         "latex": "L_{JoyStickReset}"
-                    }
+                    },
+                    "draggable": true
+                },
+                {
+                    "type": "expression",
+                    "id": "9010",
+                    "folderId": "341",
+                    "color": "#c74440",
+                    "latex": "C_{3}=\\left(L_{JoyStickX},L_{JoyStickY}\\right)",
+                    "hidden": true,
+                    "dragMode": "XY"
                 },
                 {
                     "type": "expression",
@@ -2485,15 +2482,18 @@
                     "folderId": "341",
                     "color": "#000000",
                     "latex": "L_{JoyStickThumb}=\\left(L_{JoyStickX},L_{JoyStickY}\\right)",
+                    "hidden": true,
                     "points": false,
-                    "pointSize": "0"
+                    "pointOpacity": "1",
+                    "pointSize": "0",
+                    "movablePointSize": "0"
                 },
                 {
                     "type": "expression",
                     "id": "356",
                     "folderId": "341",
                     "color": "#6042a6",
-                    "latex": "L_{JoyStickX}=-0.302",
+                    "latex": "L_{JoyStickX}=-0.448",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -2507,7 +2507,7 @@
                     "id": "357",
                     "folderId": "341",
                     "color": "#000000",
-                    "latex": "L_{JoyStickY}=-1.225",
+                    "latex": "L_{JoyStickY}=-1.47",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -2519,8 +2519,7 @@
                 {
                     "type": "folder",
                     "id": "358",
-                    "title": "Right stick",
-                    "collapsed": true
+                    "title": "Right stick"
                 },
                 {
                     "type": "expression",
@@ -2569,32 +2568,29 @@
                     "lineWidth": "0"
                 },
                 {
-                    "type": "expression",
-                    "id": "363",
+                    "type": "image",
+                    "id": "9011",
                     "folderId": "358",
-                    "color": "#000000",
-                    "latex": "\\left(x-R_{JoyStickThumb}.x\\right)^{2}+\\left(y-R_{JoyStickThumb}.y\\right)^{2}\\le \\frac{J_{oyStickSize}}{2}^{2}",
-                    "fill": true,
-                    "lines": true,
-                    "fillOpacity": "1",
-                    "lineOpacity": "1",
-                    "lineWidth": "1"
-                },
-                {
-                    "type": "expression",
-                    "id": "364",
-                    "folderId": "358",
-                    "color": "#c74440",
-                    "latex": "\\left(x-R_{JoyStickThumb}.x\\right)^{2}+\\left(y-R_{JoyStickThumb}.y\\right)^{2}\\le \\frac{J_{oyStickSize}}{2}^{2}",
-                    "fill": true,
-                    "lines": false,
-                    "colorLatex": "J_{oyStickThumbColor}",
-                    "fillOpacity": "1",
-                    "lineWidth": "0",
+                    "image_url": "data:image/png;base64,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",
+                    "name": "download.svg",
+                    "foreground": true,
+                    "center": "C_{4}",
+                    "width": "1.25J_{oyStickSize}",
+                    "height": "1.25J_{oyStickSize}",
                     "clickableInfo": {
                         "enabled": true,
                         "latex": "R_{JoyStickReset}"
-                    }
+                    },
+                    "draggable": true
+                },
+                {
+                    "type": "expression",
+                    "id": "9012",
+                    "folderId": "358",
+                    "color": "#2d70b3",
+                    "latex": "C_{4}=\\left(R_{JoyStickX},R_{JoyStickY}\\right)",
+                    "hidden": true,
+                    "dragMode": "XY"
                 },
                 {
                     "type": "expression",
@@ -2623,6 +2619,7 @@
                     "folderId": "358",
                     "color": "#000000",
                     "latex": "R_{JoyStickThumb}=\\left(R_{JoyStickX},R_{JoyStickY}\\right)",
+                    "hidden": true,
                     "points": false,
                     "pointSize": "0"
                 },
@@ -2631,7 +2628,7 @@
                     "id": "369",
                     "folderId": "358",
                     "color": "#6042a6",
-                    "latex": "R_{JoyStickX}=0.298",
+                    "latex": "R_{JoyStickX}=0.287",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -2645,7 +2642,7 @@
                     "id": "370",
                     "folderId": "358",
                     "color": "#000000",
-                    "latex": "R_{JoyStickY}=-1.225",
+                    "latex": "R_{JoyStickY}=-1.47",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -2686,7 +2683,7 @@
                     "id": "375",
                     "folderId": "371",
                     "color": "#6042a6",
-                    "latex": "J_{oyStickSize}=0.2",
+                    "latex": "J_{oyStickSize}=0.245",
                     "slider": {
                         "hardMax": true,
                         "max": "31.5"
