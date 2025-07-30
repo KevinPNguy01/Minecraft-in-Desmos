@@ -1,12 +1,12 @@
 {
-    "hash": "rmwhiffwpv",
-    "parent_hash": "zpwdvefjoy",
-    "title": "Minecraft 3.5.2 (Show controls)",
-    "created": "2025-07-30T02:54:33.729Z",
-    "versionCreatedAt": "2025-07-30T03:14:20.175Z",
-    "stateUrl": "https://www.desmos.com/calc-states/production/version/rmwhiffwpv/48adae40-6cf3-11f0-a3e8-772cb2209ce9",
-    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/rmwhiffwpv/48adae40-6cf3-11f0-a3e8-772cb2209ce9.png",
-    "currentVersion": "48adae40-6cf3-11f0-a3e8-772cb2209ce9",
+    "hash": "bhqd0qosxa",
+    "parent_hash": "rmwhiffwpv",
+    "title": "Minecraft 3.5.3 (Tick logic based on time)",
+    "created": "2025-07-30T17:43:58.702Z",
+    "versionCreatedAt": "2025-07-31T01:43:05.278Z",
+    "stateUrl": "https://www.desmos.com/calc-states/production/version/bhqd0qosxa/b3c5bb70-6daf-11f0-852a-010ea62af5ef",
+    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/bhqd0qosxa/b3c5bb70-6daf-11f0-852a-010ea62af5ef.png",
+    "currentVersion": "b3c5bb70-6daf-11f0-852a-010ea62af5ef",
     "type": "my-graph",
     "access": "link",
     "product": "graphing",
@@ -16,15 +16,15 @@
         "graph": {
             "viewport": {
                 "xmin": -2.52777777778,
-                "ymin": -2.6622029544018266,
+                "ymin": -1.199377893519573,
                 "xmax": 2.52777777778,
-                "ymax": 2.6622029544018266
+                "ymax": 1.199377893519573
             },
             "__v12ViewportLatexStash": {
                 "xmin": "-2.52777777778",
                 "xmax": "2.52777777778",
-                "ymin": "-2.6622029544018266",
-                "ymax": "2.6622029544018266"
+                "ymin": "-1.199377893519573",
+                "ymax": "1.199377893519573"
             }
         },
         "expressions": {
@@ -304,7 +304,7 @@
                     "id": "35",
                     "folderId": "3",
                     "color": "#2d70b3",
-                    "latex": "t_{ime}=6420",
+                    "latex": "t_{ime}=11400",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -317,7 +317,121 @@
                     "id": "36",
                     "folderId": "3",
                     "color": "#6042a6",
-                    "latex": "t_{ickTime}=\\left\\{d_{ayNightCycle}=1:t_{ime}\\to \\operatorname{mod}\\left(t_{ime}+10,24000\\right)\\right\\}"
+                    "latex": "t_{ickTime}\\left(d_{t}\\right)=\\left\\{d_{ayNightCycle}=1:t_{ime}\\to\\operatorname{mod}\\left(t_{ime}+1\\cdot\\left(d_{t}\\cdot\\frac{60}{1000}\\right),24000\\right)\\right\\}"
+                },
+                {
+                    "type": "folder",
+                    "id": "358",
+                    "title": "Camera Movement and Rotation",
+                    "collapsed": true
+                },
+                {
+                    "type": "expression",
+                    "id": "359",
+                    "folderId": "358",
+                    "color": "#388c46",
+                    "latex": "r_{otateCamera}\\left(d_{t}\\right)=r_{otateCameraYaw}\\left(d_{t}\\right),r_{otateCameraPitch}\\left(d_{t}\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "360",
+                    "folderId": "358",
+                    "color": "#c74440",
+                    "latex": "r_{otateCameraYaw}\\left(d_{t}\\right)=y_{aw}\\to y_{aw}+0.15\\cdot\\left(R_{JoyStickThumb}.x-R_{JoyStickCenter}.x\\right)\\cdot d_{t}\\frac{60}{1000}"
+                },
+                {
+                    "type": "expression",
+                    "id": "361",
+                    "folderId": "358",
+                    "color": "#2d70b3",
+                    "latex": "r_{otateCameraPitch}\\left(d_{t}\\right)=p_{itch}\\to\\min\\left(\\frac{\\pi}{2},\\max\\left(-\\frac{\\pi}{2},p_{itch}-0.15\\cdot\\left(R_{JoyStickThumb}.y-R_{JoyStickCenter}.y\\right)\\cdot d_{t}\\frac{60}{1000}\\right)\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "362",
+                    "folderId": "358",
+                    "color": "#388c46",
+                    "latex": "m_{oveCamera}\\left(d_{t}\\right)=m_{oveCameraX}\\left(d_{t}\\right),m_{oveCameraY}\\left(d_{t}\\right),m_{oveCameraZ}\\left(d_{t}\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "363",
+                    "folderId": "358",
+                    "color": "#c74440",
+                    "latex": "o_{nGround}=\\left\\{b_{lockDirectlyBelow}.y=c_{y}-1,0\\right\\}"
+                },
+                {
+                    "type": "expression",
+                    "id": "364",
+                    "folderId": "358",
+                    "color": "#388c46",
+                    "latex": "m_{oveCameraEastPos}\\left(d_{t}\\right)=\\left\\{c_{x}+v+0.3\\ge b_{lockEast}.x:b_{lockEast}.x-0.3,B_{toggled}\\cdot\\left(\\operatorname{floor}\\left(c_{x}\\right)-b_{lockDirectlyBelow}.x\\right)\\cdot o_{nGround}=1:\\min\\left(c_{x}+v,\\operatorname{floor}\\left(c_{x}\\right)+0.299\\right),c_{x}+v\\right\\}\\operatorname{with}v=m_{x}d_{t}\\frac{60}{1000}",
+                    "hidden": true
+                },
+                {
+                    "type": "expression",
+                    "id": "365",
+                    "folderId": "358",
+                    "color": "#6042a6",
+                    "latex": "m_{oveCameraWestPos}\\left(d_{t}\\right)=\\left\\{c_{x}+v-1.3\\le b_{lockWest}.x:b_{lockWest}.x+1.3,B_{toggled}\\cdot\\left(b_{lockDirectlyBelow}.x-\\operatorname{floor}\\left(c_{x}\\right)\\right)\\cdot o_{nGround}=1:\\max\\left(c_{x}+v,\\operatorname{floor}\\left(c_{x}\\right)+0.701\\right),c_{x}+v\\right\\}\\operatorname{with}v=m_{x}d_{t}\\frac{60}{1000}",
+                    "hidden": true
+                },
+                {
+                    "type": "expression",
+                    "id": "366",
+                    "folderId": "358",
+                    "color": "#6042a6",
+                    "latex": "m_{oveCameraNorthPos}\\left(d_{t}\\right)=\\left\\{c_{z}+v-1.3\\le b_{lockNorth}.z:b_{lockNorth}.z+1.3,B_{toggled}\\cdot\\left(b_{lockDirectlyBelow}.z-\\operatorname{floor}\\left(c_{z}\\right)\\right)\\cdot o_{nGround}=1:\\max\\left(c_{z}+v,\\operatorname{floor}\\left(c_{z}\\right)+0.701\\right),c_{z}+v\\right\\}\\operatorname{with}v=m_{z}d_{t}\\frac{60}{1000}",
+                    "hidden": true
+                },
+                {
+                    "type": "expression",
+                    "id": "367",
+                    "folderId": "358",
+                    "color": "#388c46",
+                    "latex": "m_{oveCameraSouthPos}\\left(d_{t}\\right)=\\left\\{c_{z}+v+0.3\\ge b_{lockSouth}.z:b_{lockSouth}.z-0.3,B_{toggled}\\cdot\\left(\\operatorname{floor}\\left(c_{z}\\right)-b_{lockDirectlyBelow}.z\\right)\\cdot o_{nGround}=1:\\min\\left(c_{z}+v,\\operatorname{floor}\\left(c_{z}\\right)+0.299\\right),c_{z}+v\\right\\}\\operatorname{with}v=m_{z}d_{t}\\frac{60}{1000}",
+                    "hidden": true
+                },
+                {
+                    "type": "expression",
+                    "id": "368",
+                    "folderId": "358",
+                    "color": "#2d70b3",
+                    "latex": "m_{oveCameraX}\\left(d_{t}\\right)=c_{x}\\to\\left\\{m_{x}=0:c_{x},m_{x}>0:m_{oveCameraEastPos}\\left(d_{t}\\right),m_{oveCameraWestPos}\\left(d_{t}\\right)\\right\\}"
+                },
+                {
+                    "type": "expression",
+                    "id": "369",
+                    "folderId": "358",
+                    "color": "#c74440",
+                    "latex": "m_{oveCameraY}\\left(d_{t}\\right)=c_{y}\\to\\left\\{m_{y}>0:\\left\\{c_{y}+v+1.8\\ge b_{lockAbove}.y:b_{lockAbove}.y-1.8,c_{y}+v\\right\\},c_{y}+v-1<b_{lockBelow}.y:b_{lockBelow}.y+1,c_{y}+v\\right\\}\\operatorname{with}v=m_{y}d_{t}\\frac{60}{3\\cdot1000}"
+                },
+                {
+                    "type": "expression",
+                    "id": "370",
+                    "folderId": "358",
+                    "color": "#388c46",
+                    "latex": "m_{oveCameraZ}\\left(d_{t}\\right)=c_{z}\\to\\left\\{m_{z}=0:c_{z},m_{z}>0:m_{oveCameraSouthPos}\\left(d_{t}\\right),m_{oveCameraNorthPos}\\left(d_{t}\\right)\\right\\}"
+                },
+                {
+                    "type": "folder",
+                    "id": "95",
+                    "title": "Tick Functions",
+                    "collapsed": true
+                },
+                {
+                    "type": "expression",
+                    "id": "96",
+                    "folderId": "95",
+                    "color": "#c74440",
+                    "latex": "t_{ick}\\left(d_{t}\\right)=r_{otateCamera}\\left(d_{t}\\right),m_{oveCamera}\\left(d_{t}\\right),a_{pplyGravity}\\left(d_{t}\\right),t_{ickTime}\\left(d_{t}\\right),t_{ickHandAnimation}\\left(d_{t}\\right),t_{ickInteractAnimation}\\left(d_{t}\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "791",
+                    "folderId": "95",
+                    "color": "#388c46",
+                    "latex": "t_{ick}\\left(17\\right)"
                 },
                 {
                     "type": "folder",
@@ -391,7 +505,7 @@
                     "id": "764",
                     "folderId": "41",
                     "color": "#000000",
-                    "latex": "m_{multiplier}=1+0.3\\cdot\\left(s_{printToggled}-B_{toggled}\\right)"
+                    "latex": "m_{multiplier}=0.25\\cdot\\left(1+0.3\\cdot\\left(s_{printToggled}-B_{toggled}\\right)\\right)"
                 },
                 {
                     "type": "expression",
@@ -413,7 +527,7 @@
                     "id": "44",
                     "folderId": "41",
                     "color": "#6042a6",
-                    "latex": "m_{y}=0.42"
+                    "latex": "m_{y}=0"
                 },
                 {
                     "type": "expression",
@@ -465,6 +579,13 @@
                 },
                 {
                     "type": "expression",
+                    "id": "797",
+                    "folderId": "41",
+                    "color": "#6042a6",
+                    "latex": "b_{locksInBox}\\left(s_{urroundingBlocks},\\left(c_{x}+0.3,c_{y},c_{z}-0.3\\right),\\left(c_{x}+1.3,c_{y}+1.8,c_{z}+0.3\\right)\\right)"
+                },
+                {
+                    "type": "expression",
                     "id": "52",
                     "folderId": "41",
                     "color": "#388c46",
@@ -492,12 +613,6 @@
                     "latex": "b_{lockAbove}=b_{locksInBox}\\left(s_{urroundingBlocks},\\left(c_{x}-0.3,c_{y}+1.8,c_{z}-0.3\\right),\\left(c_{x}+0.3,c_{y}+2.8,c_{z}+0.3\\right)\\right)\\left[1\\right]"
                 },
                 {
-                    "type": "expression",
-                    "id": "691",
-                    "folderId": "41",
-                    "color": "#c74440"
-                },
-                {
                     "type": "text",
                     "id": "56",
                     "folderId": "41",
@@ -505,10 +620,17 @@
                 },
                 {
                     "type": "expression",
+                    "id": "788",
+                    "folderId": "41",
+                    "color": "#388c46",
+                    "latex": "n_{extMotion}\\left(m,n\\right)=\\left\\{n\\le0:m,n_{extMotion}\\left(\\left(m-0.08\\right)\\cdot0.98,n-1\\right)\\right\\}"
+                },
+                {
+                    "type": "expression",
                     "id": "57",
                     "folderId": "41",
                     "color": "#c74440",
-                    "latex": "a_{pplyGravity}=m_{y}\\to\\left\\{c_{reativeMode}=1:\\left(A_{toggled}-B_{toggled}\\right)\\cdot0.21,m_{y}\\le0:\\left\\{o_{nGround}=1:0,m_{yNext}\\right\\},b_{lockAbove}.y=c_{y}+1.8:0,m_{yNext}\\right\\}\\operatorname{with}m_{yNext}=\\left(m_{y}-0.08\\right)\\cdot0.98"
+                    "latex": "a_{pplyGravity}\\left(d_{t}\\right)=m_{y}\\to\\left\\{c_{reativeMode}=1:\\left(A_{toggled}-B_{toggled}\\right)\\cdot0.21,m_{y}\\le0:\\left\\{o_{nGround}=1:0,m_{yNext}\\right\\},b_{lockAbove}.y=c_{y}+1.8:0,m_{yNext}\\right\\}\\operatorname{with}m_{yNext}=n_{extMotion}\\left(m_{y},d_{t}\\cdot\\frac{60}{3\\cdot1000}\\right)"
                 },
                 {
                     "type": "text",
@@ -521,7 +643,7 @@
                     "id": "59",
                     "folderId": "41",
                     "color": "#000000",
-                    "latex": "a_{pplyJump}=m_{y}\\to \\left\\{o_{nGround}\\cdot \\left\\{m_{y}=0\\right\\}=1:0.42,m_{y}\\right\\}"
+                    "latex": "a_{pplyJump}=m_{y}\\to\\left\\{o_{nGround}\\cdot\\left\\{m_{y}=0\\right\\}=1:0.42,m_{y}\\right\\}"
                 },
                 {
                     "type": "folder",
@@ -540,14 +662,14 @@
                     "id": "62",
                     "folderId": "60",
                     "color": "#c74440",
-                    "latex": "c_{oords}=\\left[\\left(5,0,0\\right),\\left(5,9,1\\right),\\left(5,7,-1\\right),\\left(5,8,0\\right),\\left(6,7,0\\right),\\left(5,0,1\\right),\\left(4,0,0\\right),\\left(5,1,0\\right),\\left(5,6,-1\\right),\\left(6,6,0\\right),\\left(4,9,1\\right),\\left(5,8,1\\right),\\left(6,7,1\\right),\\left(4,7,-1\\right),\\left(4,8,0\\right),\\left(5,0,2\\right),\\left(4,0,1\\right),\\left(5,1,1\\right),\\left(3,0,0\\right),\\left(4,1,0\\right),\\left(5,2,0\\right),\\left(4,9,2\\right),\\left(5,8,2\\right),\\left(6,7,2\\right),\\left(6,6,1\\right),\\left(4,6,-1\\right),\\left(5,6,0\\right),\\left(3,9,1\\right),\\left(3,7,-1\\right),\\left(3,8,0\\right),\\left(5,0,5\\right),\\left(5,0,3\\right),\\left(4,0,2\\right),\\left(5,1,2\\right),\\left(3,0,1\\right),\\left(5,2,1\\right),\\left(3,1,0\\right),\\left(4,2,0\\right),\\left(6,6,2\\right),\\left(4,8,2\\right),\\left(5,6,1\\right),\\left(3,6,-1\\right),\\left(4,6,0\\right),\\left(3,8,1\\right),\\left(5,0,4\\right),\\left(4,0,5\\right),\\left(5,1,5\\right),\\left(5,1,3\\right),\\left(3,0,2\\right),\\left(5,2,2\\right),\\left(3,1,1\\right),\\left(4,2,1\\right),\\left(3,2,0\\right),\\left(5,7,3\\right),\\left(5,6,2\\right),\\left(3,8,2\\right),\\left(3,6,0\\right),\\left(2,7,0\\right),\\left(4,0,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(3,0,5\\right),\\left(4,1,5\\right),\\left(5,2,5\\right),\\left(3,0,3\\right),\\left(5,2,3\\right),\\left(3,1,2\\right),\\left(4,2,2\\right),\\left(3,2,1\\right),\\left(4,3,1\\right),\\left(0,0,5\\right),\\left(5,6,3\\right),\\left(4,7,3\\right),\\left(4,5,1\\right),\\left(4,6,2\\right),\\left(3,6,1\\right),\\left(2,6,0\\right),\\left(2,7,1\\right),\\left(0,0,3\\right),\\left(3,0,4\\right),\\left(5,2,4\\right),\\left(2,0,5\\right),\\left(3,1,5\\right),\\left(4,2,5\\right),\\left(2,0,3\\right),\\left(3,1,3\\right),\\left(4,2,3\\right),\\left(3,2,2\\right),\\left(4,4,1\\right),\\left(1,0,5\\right),\\left(0,0,4\\right),\\left(0,1,5\\right),\\left(4,6,3\\right),\\left(3,7,3\\right),\\left(3,6,2\\right),\\left(2,7,2\\right),\\left(2,6,1\\right),\\left(1,0,3\\right),\\left(0,1,3\\right),\\left(2,0,4\\right),\\left(4,2,4\\right),\\left(2,1,5\\right),\\left(3,2,5\\right),\\left(2,1,3\\right),\\left(3,2,3\\right),\\left(1,0,4\\right),\\left(1,1,5\\right),\\left(0,1,4\\right),\\left(0,2,5\\right),\\left(3,6,3\\right),\\left(2,6,2\\right),\\left(1,1,3\\right),\\left(0,2,3\\right),\\left(3,2,4\\right),\\left(2,2,3\\right),\\left(1,2,5\\right),\\left(0,2,4\\right),\\left(1,2,3\\right),\\left(2,2,4\\right),\\left(1,2,4\\right)\\right]"
+                    "latex": "c_{oords}=\\left[\\left(0,2,5\\right),\\left(3,2,0\\right),\\left(0,2,3\\right),\\left(0,2,4\\right),\\left(1,2,5\\right),\\left(4,2,0\\right),\\left(3,2,1\\right),\\left(1,2,3\\right),\\left(1,2,4\\right),\\left(2,2,5\\right),\\left(5,2,0\\right),\\left(4,2,1\\right),\\left(3,2,2\\right),\\left(2,2,3\\right),\\left(2,2,4\\right),\\left(3,2,5\\right),\\left(5,2,1\\right),\\left(4,2,2\\right),\\left(3,2,3\\right),\\left(3,2,4\\right),\\left(4,2,5\\right),\\left(5,2,2\\right),\\left(4,2,3\\right),\\left(4,2,4\\right),\\left(5,2,5\\right),\\left(5,2,3\\right),\\left(5,2,4\\right)\\right]"
                 },
                 {
                     "type": "expression",
                     "id": "63",
                     "folderId": "60",
                     "color": "#2d70b3",
-                    "latex": "b_{locks}=\\left[32,21,21,21,21,32,32,32,21,21,21,21,21,21,21,32,32,32,32,32,31,21,21,21,21,21,21,21,21,21,32,32,32,32,32,31,32,31,21,21,21,21,21,21,32,32,32,32,32,31,32,31,31,21,21,21,21,21,32,32,19,19,19,32,32,31,32,31,32,31,31,19,32,21,21,19,21,21,21,21,32,32,31,32,32,31,32,32,31,31,19,32,32,32,21,21,21,21,21,32,32,32,31,32,31,32,31,32,32,32,31,21,21,32,31,10,31,31,31,31,16,35\\right]"
+                    "latex": "b_{locks}=\\left[31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31\\right]"
                 },
                 {
                     "type": "expression",
@@ -566,7 +688,7 @@
                     "id": "64",
                     "folderId": "60",
                     "color": "#c74440",
-                    "latex": "c_{oords1}=\\left[\\left(5,0,0\\right),\\left(5,9,1\\right),\\left(5,7,-1\\right),\\left(5,8,0\\right),\\left(6,7,0\\right),\\left(5,0,1\\right),\\left(4,0,0\\right),\\left(5,1,0\\right),\\left(5,6,-1\\right),\\left(6,6,0\\right),\\left(4,9,1\\right),\\left(5,8,1\\right),\\left(6,7,1\\right),\\left(4,7,-1\\right),\\left(4,8,0\\right),\\left(5,0,2\\right),\\left(4,0,1\\right),\\left(5,1,1\\right),\\left(3,0,0\\right),\\left(4,1,0\\right),\\left(5,2,0\\right),\\left(4,9,2\\right),\\left(5,8,2\\right),\\left(6,7,2\\right),\\left(6,6,1\\right),\\left(4,6,-1\\right),\\left(5,6,0\\right),\\left(3,9,1\\right),\\left(3,7,-1\\right),\\left(3,8,0\\right),\\left(5,0,5\\right),\\left(5,0,3\\right),\\left(4,0,2\\right),\\left(5,1,2\\right),\\left(3,0,1\\right),\\left(5,2,1\\right),\\left(3,1,0\\right),\\left(4,2,0\\right),\\left(6,6,2\\right),\\left(4,8,2\\right),\\left(5,6,1\\right),\\left(3,6,-1\\right),\\left(4,6,0\\right),\\left(3,8,1\\right),\\left(5,0,4\\right),\\left(4,0,5\\right),\\left(5,1,5\\right),\\left(5,1,3\\right),\\left(3,0,2\\right),\\left(5,2,2\\right),\\left(3,1,1\\right),\\left(4,2,1\\right),\\left(3,2,0\\right),\\left(5,7,3\\right),\\left(5,6,2\\right),\\left(3,8,2\\right),\\left(3,6,0\\right),\\left(2,7,0\\right),\\left(4,0,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(5,1,4\\right),\\left(3,0,5\\right),\\left(4,1,5\\right),\\left(5,2,5\\right),\\left(3,0,3\\right),\\left(5,2,3\\right),\\left(3,1,2\\right),\\left(4,2,2\\right),\\left(3,2,1\\right),\\left(4,3,1\\right),\\left(0,0,5\\right),\\left(5,6,3\\right),\\left(4,7,3\\right),\\left(4,5,1\\right),\\left(4,6,2\\right),\\left(3,6,1\\right),\\left(2,6,0\\right),\\left(2,7,1\\right),\\left(0,0,3\\right),\\left(3,0,4\\right),\\left(5,2,4\\right),\\left(2,0,5\\right),\\left(3,1,5\\right),\\left(4,2,5\\right),\\left(2,0,3\\right),\\left(3,1,3\\right),\\left(4,2,3\\right),\\left(3,2,2\\right),\\left(4,4,1\\right),\\left(1,0,5\\right),\\left(0,0,4\\right),\\left(0,1,5\\right),\\left(4,6,3\\right),\\left(3,7,3\\right),\\left(3,6,2\\right),\\left(2,7,2\\right),\\left(2,6,1\\right),\\left(1,0,3\\right),\\left(0,1,3\\right),\\left(2,0,4\\right),\\left(4,2,4\\right),\\left(2,1,5\\right),\\left(3,2,5\\right),\\left(2,1,3\\right),\\left(3,2,3\\right),\\left(1,0,4\\right),\\left(1,1,5\\right),\\left(0,1,4\\right),\\left(0,2,5\\right),\\left(3,6,3\\right),\\left(2,6,2\\right),\\left(1,1,3\\right),\\left(0,2,3\\right),\\left(3,2,4\\right),\\left(2,2,3\\right),\\left(1,2,5\\right),\\left(0,2,4\\right),\\left(1,2,3\\right),\\left(2,2,4\\right),\\left(1,2,4\\right)\\right]"
+                    "latex": "c_{oords1}=\\left[\\left(0,2,5\\right),\\left(3,2,0\\right),\\left(0,2,3\\right),\\left(0,2,4\\right),\\left(1,2,5\\right),\\left(4,2,0\\right),\\left(3,2,1\\right),\\left(1,2,3\\right),\\left(1,2,4\\right),\\left(2,2,5\\right),\\left(5,2,0\\right),\\left(4,2,1\\right),\\left(3,2,2\\right),\\left(2,2,3\\right),\\left(2,2,4\\right),\\left(3,2,5\\right),\\left(5,2,1\\right),\\left(4,2,2\\right),\\left(3,2,3\\right),\\left(3,2,4\\right),\\left(4,2,5\\right),\\left(5,2,2\\right),\\left(4,2,3\\right),\\left(4,2,4\\right),\\left(5,2,5\\right),\\left(5,2,3\\right),\\left(5,2,4\\right),\\left(5,3,4\\right)\\right]"
                 },
                 {
                     "type": "expression",
@@ -587,7 +709,7 @@
                     "id": "67",
                     "folderId": "60",
                     "color": "#6042a6",
-                    "latex": "b_{locks1}=\\left[32,21,21,21,21,32,32,32,21,21,21,21,21,21,21,32,32,32,32,32,31,21,21,21,21,21,21,21,21,21,32,32,32,32,32,31,32,31,21,21,21,21,21,21,32,32,32,32,32,31,32,31,31,21,21,21,21,21,32,32,19,19,19,32,32,31,32,31,32,31,31,19,32,21,21,19,21,21,21,21,32,32,31,32,32,31,32,32,31,31,19,32,32,32,21,21,21,21,21,32,32,32,31,32,31,32,31,32,32,32,31,21,21,32,31,10,31,31,31,31,16,35\\right]"
+                    "latex": "b_{locks1}=\\left[31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,21\\right]"
                 },
                 {
                     "type": "expression",
@@ -693,7 +815,7 @@
                     "id": "79",
                     "folderId": "78",
                     "color": "#6042a6",
-                    "latex": "y_{aw}=33.038821305555466",
+                    "latex": "y_{aw}=61.29844205555547",
                     "slider": {
                         "hardMin": true,
                         "animationPeriod": 8000,
@@ -705,7 +827,7 @@
                     "id": "80",
                     "folderId": "78",
                     "color": "#000000",
-                    "latex": "p_{itch}=0.351593717118595",
+                    "latex": "p_{itch}=1.5707963267948966",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -718,7 +840,7 @@
                     "id": "81",
                     "folderId": "78",
                     "color": "#c74440",
-                    "latex": "c_{x}=1.8486922660438463"
+                    "latex": "c_{x}=5.522846117907956"
                 },
                 {
                     "type": "expression",
@@ -732,7 +854,7 @@
                     "id": "83",
                     "folderId": "78",
                     "color": "#388c46",
-                    "latex": "c_{z}=4.405097874505887"
+                    "latex": "c_{z}=4.495057078252441"
                 },
                 {
                     "type": "expression",
@@ -838,19 +960,6 @@
                     "folderId": "91",
                     "color": "#c74440",
                     "latex": "p_{rojectPoint}\\left(p\\right)=p_{rojectPointProject}\\left(c_{ameraTransform}\\left(p\\right)\\right)"
-                },
-                {
-                    "type": "folder",
-                    "id": "95",
-                    "title": "Tick Functions",
-                    "collapsed": true
-                },
-                {
-                    "type": "expression",
-                    "id": "96",
-                    "folderId": "95",
-                    "color": "#c74440",
-                    "latex": "t_{ick}\\left(d_{t}\\right)=r_{otateCamera},m_{oveCamera},a_{pplyGravity},t_{ickTime},t_{ickHandAnimation},t_{ickInteractAnimation}"
                 },
                 {
                     "type": "folder",
@@ -1732,14 +1841,14 @@
                     "id": "134",
                     "folderId": "132",
                     "color": "#388c46",
-                    "latex": "h_{andAnimationDelta}=0.4\\cdot \\frac{\\operatorname{max}\\left(0.25\\cdot J_{oyStickSize},2\\cdot \\sqrt{\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)^{2}+\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)^{2}}\\right)}{J_{oyStickSize}}"
+                    "latex": "h_{andAnimationDelta}=0.4m_{multiplier}\\cdot\\frac{\\max\\left(0.25\\cdot J_{oyStickSize},2\\cdot\\sqrt{\\left(L_{JoyStickThumb}.x-L_{JoyStickCenter}.x\\right)^{2}+\\left(L_{JoyStickThumb}.y-L_{JoyStickCenter}.y\\right)^{2}}\\right)}{J_{oyStickSize}}"
                 },
                 {
                     "type": "expression",
                     "id": "135",
                     "folderId": "132",
                     "color": "#c74440",
-                    "latex": "t_{ickHandAnimation}=h_{andAnimationTime}\\to \\left\\{\\operatorname{abs}\\left(m_{x}\\right)+\\operatorname{abs}\\left(m_{z}\\right)+\\left\\{h_{andAnimationTime}>3\\cdot \\frac{\\pi}{2},0\\right\\}>0:\\operatorname{mod}\\left(h_{andAnimationTime}+h_{andAnimationDelta},2\\cdot \\pi\\right),h_{andAnimationTime}>\\frac{\\pi}{2}:\\operatorname{min}\\left(h_{andAnimationTime}+h_{andAnimationDelta},\\frac{3\\cdot \\pi}{2}\\right),\\operatorname{min}\\left(h_{andAnimationTime}+h_{andAnimationDelta},\\frac{\\pi}{2}\\right)\\right\\}"
+                    "latex": "t_{ickHandAnimation}\\left(d_{t}\\right)=h_{andAnimationTime}\\to\\left\\{\\operatorname{abs}\\left(m_{x}\\right)+\\operatorname{abs}\\left(m_{z}\\right)+\\left\\{h_{andAnimationTime}>3\\frac{\\pi}{2},0\\right\\}>0:\\operatorname{mod}\\left(h_{andAnimationTime}+d_{elta},2\\cdot\\pi\\right),h_{andAnimationTime}>\\frac{\\pi}{2}:\\min\\left(h_{andAnimationTime}+d_{elta},\\frac{3\\cdot\\pi}{2}\\right),\\min\\left(h_{andAnimationTime}+d_{elta},\\frac{\\pi}{2}\\right)\\right\\}\\operatorname{with}d_{elta}=h_{andAnimationDelta}\\left(d_{t}\\cdot\\frac{60}{1000}\\right)"
                 },
                 {
                     "type": "expression",
@@ -1826,7 +1935,7 @@
                     "id": "146",
                     "folderId": "132",
                     "color": "#c74440",
-                    "latex": "i_{nteractAnimationTime}=0",
+                    "latex": "i_{nteractAnimationTime}=1",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -1842,14 +1951,14 @@
                     "id": "147",
                     "folderId": "132",
                     "color": "#388c46",
-                    "latex": "t_{ickInteractAnimation}=i_{nteractAnimationTime}\\to \\operatorname{min}\\left(1,i_{nteractAnimationTime}+i_{nteractAnimationDelta}\\right)"
+                    "latex": "t_{ickInteractAnimation}\\left(d_{t}\\right)=i_{nteractAnimationTime}\\to\\min\\left(1,i_{nteractAnimationTime}+i_{nteractAnimationDelta}\\cdot\\left(d_{t}\\cdot\\frac{60}{1000}\\right)\\right)"
                 },
                 {
                     "type": "expression",
                     "id": "148",
                     "folderId": "132",
                     "color": "#2d70b3",
-                    "latex": "i_{nteractAnimationDelta}=0.175"
+                    "latex": "i_{nteractAnimationDelta}=0.05"
                 },
                 {
                     "type": "expression",
@@ -2278,7 +2387,7 @@
                     "id": "203",
                     "folderId": "182",
                     "color": "#c74440",
-                    "latex": "H_{otBarItems}=\\left[1,35,3,5,32,16,19,0,0\\right]"
+                    "latex": "H_{otBarItems}=\\left[19,20,16,21,28,31,0,0,0\\right]"
                 },
                 {
                     "type": "expression",
@@ -2762,7 +2871,7 @@
                     "id": "428",
                     "folderId": "385",
                     "color": "#388c46",
-                    "latex": "d_{ayNightCycle}=1",
+                    "latex": "d_{ayNightCycle}=0",
                     "slider": {
                         "hardMin": true,
                         "hardMax": true,
@@ -2783,7 +2892,7 @@
                     "id": "430",
                     "folderId": "385",
                     "color": "#2d70b3",
-                    "latex": "s_{howControls}=1",
+                    "latex": "s_{howControls}=0",
                     "hidden": true,
                     "slider": {
                         "hardMin": true,
@@ -2997,7 +3106,8 @@
                     "type": "folder",
                     "id": "774",
                     "title": "Controls Labels",
-                    "inFrontOfEverything": true
+                    "inFrontOfEverything": true,
+                    "collapsed": true
                 },
                 {
                     "type": "expression",
@@ -4139,101 +4249,12 @@
                         "hardMax": true,
                         "max": "31.5"
                     }
-                },
-                {
-                    "type": "folder",
-                    "id": "358",
-                    "title": "Camera Movement and Rotation",
-                    "collapsed": true
-                },
-                {
-                    "type": "expression",
-                    "id": "359",
-                    "folderId": "358",
-                    "color": "#388c46",
-                    "latex": "r_{otateCamera}=r_{otateCameraYaw},r_{otateCameraPitch}"
-                },
-                {
-                    "type": "expression",
-                    "id": "360",
-                    "folderId": "358",
-                    "color": "#c74440",
-                    "latex": "r_{otateCameraYaw}=y_{aw}\\to y_{aw}+0.25\\cdot \\left(R_{JoyStickThumb}.x-R_{JoyStickCenter}.x\\right)"
-                },
-                {
-                    "type": "expression",
-                    "id": "361",
-                    "folderId": "358",
-                    "color": "#2d70b3",
-                    "latex": "r_{otateCameraPitch}=p_{itch}\\to \\operatorname{min}\\left(\\frac{\\pi}{2},\\operatorname{max}\\left(-\\frac{\\pi}{2},p_{itch}-0.25\\cdot \\left(R_{JoyStickThumb}.y-R_{JoyStickCenter}.y\\right)\\right)\\right)"
-                },
-                {
-                    "type": "expression",
-                    "id": "362",
-                    "folderId": "358",
-                    "color": "#388c46",
-                    "latex": "m_{oveCamera}=m_{oveCameraX},m_{oveCameraY},m_{oveCameraZ}"
-                },
-                {
-                    "type": "expression",
-                    "id": "363",
-                    "folderId": "358",
-                    "color": "#c74440",
-                    "latex": "o_{nGround}=\\left\\{b_{lockDirectlyBelow}.y=c_{y}-1,0\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "364",
-                    "folderId": "358",
-                    "color": "#388c46",
-                    "latex": "m_{oveCameraEastPos}=\\left\\{c_{x}+m_{x}+0.3\\ge b_{lockEast}.x:b_{lockEast}.x-0.3,B_{toggled}\\cdot \\left(\\operatorname{floor}\\left(c_{x}\\right)-b_{lockDirectlyBelow}.x\\right)\\cdot o_{nGround}=1:\\operatorname{min}\\left(c_{x}+m_{x},\\operatorname{floor}\\left(c_{x}\\right)+0.299\\right),c_{x}+m_{x}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "365",
-                    "folderId": "358",
-                    "color": "#6042a6",
-                    "latex": "m_{oveCameraWestPos}=\\left\\{c_{x}+m_{x}-1.3\\le b_{lockWest}.x:b_{lockWest}.x+1.3,B_{toggled}\\cdot \\left(b_{lockDirectlyBelow}.x-\\operatorname{floor}\\left(c_{x}\\right)\\right)\\cdot o_{nGround}=1:\\operatorname{max}\\left(c_{x}+m_{x},\\operatorname{floor}\\left(c_{x}\\right)+0.701\\right),c_{x}+m_{x}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "366",
-                    "folderId": "358",
-                    "color": "#6042a6",
-                    "latex": "m_{oveCameraNorthPos}=\\left\\{c_{z}+m_{z}-1.3\\le b_{lockNorth}.z:b_{lockNorth}.z+1.3,B_{toggled}\\cdot \\left(b_{lockDirectlyBelow}.z-\\operatorname{floor}\\left(c_{z}\\right)\\right)\\cdot o_{nGround}=1:\\operatorname{max}\\left(c_{z}+m_{z},\\operatorname{floor}\\left(c_{z}\\right)+0.701\\right),c_{z}+m_{z}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "367",
-                    "folderId": "358",
-                    "color": "#388c46",
-                    "latex": "m_{oveCameraSouthPos}=\\left\\{c_{z}+m_{z}+0.3\\ge b_{lockSouth}.z:b_{lockSouth}.z-0.3,B_{toggled}\\cdot \\left(\\operatorname{floor}\\left(c_{z}\\right)-b_{lockDirectlyBelow}.z\\right)\\cdot o_{nGround}=1:\\operatorname{min}\\left(c_{z}+m_{z},\\operatorname{floor}\\left(c_{z}\\right)+0.299\\right),c_{z}+m_{z}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "368",
-                    "folderId": "358",
-                    "color": "#2d70b3",
-                    "latex": "m_{oveCameraX}=c_{x}\\to\\left\\{m_{x}>0:m_{oveCameraEastPos},m_{oveCameraWestPos}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "369",
-                    "folderId": "358",
-                    "color": "#c74440",
-                    "latex": "m_{oveCameraY}=c_{y}\\to \\left\\{m_{y}>0:\\left\\{c_{y}+m_{y}+1.8\\ge b_{lockAbove}.y:b_{lockAbove}.y-1.8,c_{y}+m_{y}\\right\\},c_{y}+m_{y}-1<b_{lockBelow}.y:b_{lockBelow}.y+1,c_{y}+m_{y}\\right\\}"
-                },
-                {
-                    "type": "expression",
-                    "id": "370",
-                    "folderId": "358",
-                    "color": "#388c46",
-                    "latex": "m_{oveCameraZ}=c_{z}\\to\\left\\{m_{z}>0:m_{oveCameraSouthPos},m_{oveCameraNorthPos}\\right\\}"
                 }
             ],
             "ticker": {
                 "handlerLatex": "t_{ick}\\left(\\operatorname{dt}\\right)",
-                "minStepLatex": "0",
+                "minStepLatex": "\\frac{60}{1000}",
+                "playing": true,
                 "open": true
             }
         },
