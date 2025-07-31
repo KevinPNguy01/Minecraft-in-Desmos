@@ -1,12 +1,12 @@
 {
-    "hash": "bhqd0qosxa",
-    "parent_hash": "rmwhiffwpv",
-    "title": "Minecraft 3.5.3 (Tick logic based on time)",
-    "created": "2025-07-30T17:43:58.702Z",
-    "versionCreatedAt": "2025-07-31T01:43:05.278Z",
-    "stateUrl": "https://www.desmos.com/calc-states/production/version/bhqd0qosxa/b3c5bb70-6daf-11f0-852a-010ea62af5ef",
-    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/bhqd0qosxa/b3c5bb70-6daf-11f0-852a-010ea62af5ef.png",
-    "currentVersion": "b3c5bb70-6daf-11f0-852a-010ea62af5ef",
+    "hash": "ffpw2bjeco",
+    "parent_hash": "bhqd0qosxa",
+    "title": "Minecraft 3.5.4 (Save player coords)",
+    "created": "2025-07-31T15:20:27.131Z",
+    "versionCreatedAt": "2025-07-31T15:20:27.131Z",
+    "stateUrl": "https://www.desmos.com/calc-states/production/version/ffpw2bjeco/e2fa8390-6e21-11f0-b584-9fa89586da44",
+    "thumbUrl": "https://www.desmos.com/calc_thumbs/production/version/ffpw2bjeco/e2fa8390-6e21-11f0-b584-9fa89586da44.png",
+    "currentVersion": "e2fa8390-6e21-11f0-b584-9fa89586da44",
     "type": "my-graph",
     "access": "link",
     "product": "graphing",
@@ -16,15 +16,15 @@
         "graph": {
             "viewport": {
                 "xmin": -2.52777777778,
-                "ymin": -1.199377893519573,
+                "ymin": -7.600018335173531,
                 "xmax": 2.52777777778,
-                "ymax": 1.199377893519573
+                "ymax": 7.600018335173531
             },
             "__v12ViewportLatexStash": {
                 "xmin": "-2.52777777778",
                 "xmax": "2.52777777778",
-                "ymin": "-1.199377893519573",
-                "ymax": "1.199377893519573"
+                "ymin": "-7.600018335173531",
+                "ymax": "7.600018335173531"
             }
         },
         "expressions": {
@@ -675,13 +675,20 @@
                     "type": "expression",
                     "id": "692",
                     "folderId": "60",
-                    "color": "#2d70b3"
+                    "color": "#2d70b3",
+                    "latex": "p=\\left(c_{x},c_{y},c_{z}\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "800",
+                    "folderId": "60",
+                    "color": "#388c46"
                 },
                 {
                     "type": "text",
                     "id": "694",
                     "folderId": "60",
-                    "text": "Saved block coordinates and ID data from other worlds"
+                    "text": "Saved block coordinates and ID data from other worlds. Also player coordinates"
                 },
                 {
                     "type": "expression",
@@ -729,6 +736,27 @@
                     "type": "expression",
                     "id": "695",
                     "folderId": "60",
+                    "color": "#6042a6",
+                    "latex": "p_{1}=\\left(1,3,1\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "802",
+                    "folderId": "60",
+                    "color": "#000000",
+                    "latex": "p_{2}=\\left(1,3,1\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "803",
+                    "folderId": "60",
+                    "color": "#c74440",
+                    "latex": "p_{3}=\\left(1,3,1\\right)"
+                },
+                {
+                    "type": "expression",
+                    "id": "801",
+                    "folderId": "60",
                     "color": "#6042a6"
                 },
                 {
@@ -742,14 +770,14 @@
                     "id": "71",
                     "folderId": "60",
                     "color": "#000000",
-                    "latex": "S_{ave}\\left(W\\right)=\\left\\{W=1:\\left(c_{oords1}\\to c_{oords},b_{locks1}\\to b_{locks}\\right),W=2:\\left(c_{oords2}\\to c_{oords},b_{locks2}\\to b_{locks}\\right),W=3:\\left(c_{oords3}\\to c_{oords},b_{locks3}\\to b_{locks}\\right)\\right\\}"
+                    "latex": "S_{ave}\\left(W\\right)=\\left\\{W=1:\\left(c_{oords1}\\to c_{oords},b_{locks1}\\to b_{locks},p_{1}\\to p\\right),W=2:\\left(c_{oords2}\\to c_{oords},b_{locks2}\\to b_{locks},p_{2}\\to p\\right),W=3:\\left(c_{oords3}\\to c_{oords},b_{locks3}\\to b_{locks},p_{3}\\to p\\right)\\right\\}"
                 },
                 {
                     "type": "expression",
                     "id": "72",
                     "folderId": "60",
                     "color": "#2d70b3",
-                    "latex": "L_{oad}\\left(W\\right)=\\left\\{W=1:\\left(c_{oords}\\to c_{oords1},b_{locks}\\to b_{locks1}\\right),W=2:\\left(c_{oords}\\to c_{oords2},b_{locks}\\to b_{locks2}\\right),W=3:\\left(c_{oords}\\to c_{oords3},b_{locks}\\to b_{locks3}\\right)\\right\\}"
+                    "latex": "L_{oad}\\left(W\\right)=\\left\\{W=1:\\left(c_{oords}\\to c_{oords1},b_{locks}\\to b_{locks1},c_{x}\\to p_{1}.x,c_{y}\\to p_{1}.y,c_{z}\\to p_{1}.z\\right),W=2:\\left(c_{oords}\\to c_{oords2},b_{locks}\\to b_{locks2},c_{x}\\to p_{2}.x,c_{y}\\to p_{2}.y,c_{z}\\to p_{2}.z\\right),W=3:\\left(c_{oords}\\to c_{oords3},b_{locks}\\to b_{locks3},c_{x}\\to p_{3}.x,c_{y}\\to p_{3}.y,c_{z}\\to p_{3}.z\\right)\\right\\}"
                 },
                 {
                     "type": "expression",
