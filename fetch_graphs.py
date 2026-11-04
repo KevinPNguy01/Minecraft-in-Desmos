@@ -18,14 +18,12 @@ for graph in graphs:
     hash = graph["hash"]
     if title.startswith("Minecraft 3") and created >= "2025":
         graph_data = requests.get(f"https://www.desmos.com/calculator/{hash}", headers={"Cookie": cookie, "Accept": "application/json"}).json()
-        with open(f"graph.json", "w") as f:
+        with open("graph.json", "w") as f:
             json.dump(graph_data, f, indent=4)
-            timestamp = created
-            env = os.environ.copy()
-            env["GIT_AUTHOR_DATE"] = timestamp
-            env["GIT_COMMITTER_DATE"] = timestamp
-            message = title.split("(")[-1].replace("(", "").replace(")", "  ")
-            time.sleep(0.5)
-            subprocess.run(["git", "add", "graph.json"], env=env)
-            subprocess.run(["git", "commit", "-m", f"{message}"], env=env)
-            time.sleep(0.5)
+        timestamp = created
+        env = os.environ.copy()
+        env["GIT_AUTHOR_DATE"] = timestamp
+        env["GIT_COMMITTER_DATE"] = timestamp
+        message = title.split("(")[-1].replace("(", "").replace(")", "  ")
+        subprocess.run(["git", "add", "graph.json"], env=env)
+        subprocess.run(["git", "commit", "-m", f"{message}"], env=env)
